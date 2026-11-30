@@ -3090,6 +3090,22 @@
     "featured": true
   },
   {
+    "name": "Orkas",
+    "url": "https://github.com/Orkas-AI/Orkas",
+    "category": "gui-clients",
+    "type": "repo",
+    "desc": {
+      "en": "MIT-licensed desktop app for macOS and Windows that runs the locally installed Claude Code CLI in project folders and coordinates it with other agents.",
+      "zh": "采用 MIT 许可证的 macOS 和 Windows 桌面应用，可在项目文件夹中调用本机安装的 Claude Code CLI，并与其他智能体协作。"
+    },
+    "tags": [
+      "desktop",
+      "gui",
+      "multi-agent"
+    ],
+    "featured": false
+  },
+  {
     "name": "VibeTunnel",
     "url": "https://github.com/amantus-ai/vibetunnel",
     "category": "gui-clients",
