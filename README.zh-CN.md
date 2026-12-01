@@ -169,7 +169,7 @@ _即插即用的扩展内容：技能、子代理、斜杠命令、钩子、插�
 - [SkillsMP](https://skillsmp.com) 🌐 — 社区技能市场，索引 GitHub 上数百万开源智能体技能，可按类别或职业搜索，并提供 REST API 和 MCP 服务器。
 - [skill-creator (Anthropic)](https://github.com/anthropics/skills/tree/main/skills/skill-creator) — Anthropic 官方元技能，用于创建、修改和评估新技能，附带脚本、参考资料和评测查看器。
 - [Claude Code docs: Extend Claude with skills](https://code.claude.com/docs/en/skills) 📘 — Claude Code 官方技能编写指南；自定义斜杠命令现已并入技能体系，.claude/commands 目录仍可继续使用。
-- [Ship-Ready Lite](https://github.com/tego101/ship-ready-lite) — 免费 MIT 起步套件，含三个 Claude Code 清单式技能、两条 Cursor 规则，以及使用项目本地 Biome 或 Prettier 的格式化 hook。
+- [Claude Code + Cursor Starter](https://github.com/tego101/claude-code-cursor-starter) — 免费 MIT 起步套件，含三个 Claude Code 清单式技能、两条 Cursor 规则，以及使用项目本地 Biome 或 Prettier 的格式化 hook。
 
 <a id="subagents"></a>
 ### 子代理 Subagents

@@ -169,7 +169,7 @@ _Drop-in content that teaches Claude Code new tricks: skills, subagents, slash c
 - [SkillsMP](https://skillsmp.com) 🌐 — Community skills marketplace indexing millions of open-source agent skills from GitHub, searchable by category or occupation, with REST API and MCP server.
 - [skill-creator (Anthropic)](https://github.com/anthropics/skills/tree/main/skills/skill-creator) — Anthropic's official meta-skill for creating, editing and evaluating new skills, bundled with scripts, references and an eval viewer.
 - [Claude Code docs: Extend Claude with skills](https://code.claude.com/docs/en/skills) 📘 — Official guide to writing SKILL.md skills in Claude Code; custom slash commands are now merged into skills, while .claude/commands still works.
-- [Ship-Ready Lite](https://github.com/tego101/ship-ready-lite) — Free MIT starter with three Claude Code checklist skills, two Cursor rules, and a format hook that uses the project's local Biome or Prettier.
+- [Claude Code + Cursor Starter](https://github.com/tego101/claude-code-cursor-starter) — Free MIT starter with three Claude Code checklist skills, two Cursor rules, and a format hook that uses the project's local Biome or Prettier.
 
 <a id="subagents"></a>
 ### Subagents
