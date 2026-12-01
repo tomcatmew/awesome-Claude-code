@@ -9,7 +9,7 @@
 # Awesome Claude Code
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Resources](https://img.shields.io/badge/resources-555-d97757?style=flat-square)](#contents)
+[![Resources](https://img.shields.io/badge/resources-556-d97757?style=flat-square)](#contents)
 [![Website](https://img.shields.io/badge/website-online-2ea44f?style=flat-square)](https://tomcatmew.github.io/awesome-Claude-code/)
 [![Updated](https://img.shields.io/badge/updated-2026--11--30-blue?style=flat-square)](https://github.com/tomcatmew/awesome-Claude-code/commits/main)
 [![Stars](https://img.shields.io/github/stars/tomcatmew/awesome-Claude-code?style=flat-square&color=yellow)](https://github.com/tomcatmew/awesome-Claude-code/stargazers)
@@ -26,7 +26,7 @@
 
 </div>
 
-> 共 **555** 个资源 · **41** 个分类 · **364** 个 GitHub 仓库，合计 **9.5M** Star · 更新于 **2026-11-30**
+> 共 **556** 个资源 · **41** 个分类 · **365** 个 GitHub 仓库，合计 **9.5M** Star · 更新于 **2026-11-30**
 >
 > **图例：** 🏆 精选 · ⭐ GitHub Star（每周自动更新）· 🇨🇳 国人/中文 · 🇯🇵 日本 · 🇰🇷 韩国 · 🗄️ 已归档 · 📘 文档 · 📝 文章 · 🎓 课程 · 📺 视频 · 💬 社区
 
@@ -54,8 +54,8 @@
 
 - 🏛️ [官方资源](#official) <sub>36</sub>
   - [官方仓库](#official-repos) <sub>13</sub> · [官方 SDK](#official-sdks) <sub>12</sub> · [官方文档与课程](#official-learning) <sub>11</sub>
-- 🧩 [扩展 Claude Code](#extending) <sub>74</sub>
-  - [Agent Skills 技能](#skills) <sub>23</sub> · [子代理 Subagents](#subagents) <sub>8</sub> · [斜杠命令](#commands) <sub>7</sub> · [钩子 Hooks](#hooks) <sub>13</sub> · [插件与插件市场](#plugins) <sub>11</sub> · [CLAUDE.md、配置与模板](#claude-md) <sub>12</sub>
+- 🧩 [扩展 Claude Code](#extending) <sub>75</sub>
+  - [Agent Skills 技能](#skills) <sub>24</sub> · [子代理 Subagents](#subagents) <sub>8</sub> · [斜杠命令](#commands) <sub>7</sub> · [钩子 Hooks](#hooks) <sub>13</sub> · [插件与插件市场](#plugins) <sub>11</sub> · [CLAUDE.md、配置与模板](#claude-md) <sub>12</sub>
 - 🧭 [工作流与编排](#workflows) <sub>64</sub>
   - [框架与方法论](#frameworks) <sub>19</sub> · [多代理与并行会话](#orchestration) <sub>26</sub> · [记忆与上下文](#memory-context) <sub>19</sub>
 - 🛠️ [工具链](#tooling) <sub>79</sub>
@@ -169,6 +169,7 @@ _即插即用的扩展内容：技能、子代理、斜杠命令、钩子、插�
 - [SkillsMP](https://skillsmp.com) 🌐 — 社区技能市场，索引 GitHub 上数百万开源智能体技能，可按类别或职业搜索，并提供 REST API 和 MCP 服务器。
 - [skill-creator (Anthropic)](https://github.com/anthropics/skills/tree/main/skills/skill-creator) — Anthropic 官方元技能，用于创建、修改和评估新技能，附带脚本、参考资料和评测查看器。
 - [Claude Code docs: Extend Claude with skills](https://code.claude.com/docs/en/skills) 📘 — Claude Code 官方技能编写指南；自定义斜杠命令现已并入技能体系，.claude/commands 目录仍可继续使用。
+- [Claude Code + Cursor Starter](https://github.com/tego101/claude-code-cursor-starter) — 免费 MIT 起步套件，含三个 Claude Code 清单式技能、两条 Cursor 规则，以及使用项目本地 Biome 或 Prettier 的格式化 hook。
 
 <a id="subagents"></a>
 ### 子代理 Subagents

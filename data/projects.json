@@ -922,6 +922,18 @@
     "region": "cn"
   },
   {
+    "name": "Claude Code + Cursor Starter",
+    "url": "https://github.com/tego101/claude-code-cursor-starter",
+    "category": "skills",
+    "type": "repo",
+    "desc": {
+      "en": "Free MIT starter with three Claude Code checklist skills, two Cursor rules, and a format hook that uses the project's local Biome or Prettier.",
+      "zh": "免费 MIT 起步套件，含三个 Claude Code 清单式技能、两条 Cursor 规则，以及使用项目本地 Biome 或 Prettier 的格式化 hook。"
+    },
+    "tags": ["skills", "hooks"],
+    "featured": false
+  },
+  {
     "name": "awesome-claude-code-subagents (VoltAgent)",
     "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
     "category": "subagents",
