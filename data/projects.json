@@ -3697,6 +3697,23 @@
     ]
   },
   {
+    "name": "Sandscale",
+    "url": "https://sandscale.dev",
+    "category": "sandbox",
+    "type": "website",
+    "desc": {
+      "en": "Gives each coding agent (Claude Code, Codex, Cursor) its own hosted Firecracker microVM, reachable over MCP, a REST API or an SDK.",
+      "zh": "为每个编程代理（Claude Code、Codex、Cursor）提供独立的托管 Firecracker 微虚拟机，可通过 MCP、REST API 或 SDK 使用。"
+    },
+    "tags": [
+      "microvm",
+      "firecracker",
+      "mcp",
+      "hosted"
+    ],
+    "featured": false
+  },
+  {
     "name": "Claude Code Review (managed)",
     "url": "https://code.claude.com/docs/en/code-review",
     "category": "ci-cd",
