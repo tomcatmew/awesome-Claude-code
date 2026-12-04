@@ -667,6 +667,22 @@
     ]
   },
   {
+    "name": "MyCrew",
+    "url": "https://join-mycrew.com/",
+    "category": "skills",
+    "type": "website",
+    "desc": {
+      "en": "Catalog and marketplace for Claude skills with task-specific examples, upstream GitHub links for open-source entries, and a submission flow for creators.",
+      "zh": "Claude 技能目录与市场，提供按任务整理的用例，为开源条目附上 GitHub 源链接，并支持创作者提交技能。"
+    },
+    "tags": [
+      "skills",
+      "marketplace",
+      "examples"
+    ],
+    "featured": false
+  },
+  {
     "name": "Scientific Agent Skills (K-Dense)",
     "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
     "category": "skills",
