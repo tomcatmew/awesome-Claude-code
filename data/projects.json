@@ -8805,5 +8805,20 @@
       "resources"
     ],
     "region": "cn"
+  },
+  {
+    "name": "Alook",
+    "url": "https://github.com/alookai/alook",
+    "category": "gui-clients",
+    "type": "repo",
+    "desc": {
+      "en": "Shared channels for people and locally running Claude Code and other coding agents.",
+      "zh": "让人和本机运行的 Claude Code 等编程智能体在共享频道中协作。"
+    },
+    "tags": [
+      "desktop",
+      "collaboration"
+    ],
+    "featured": false
   }
 ]
