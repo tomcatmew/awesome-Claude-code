@@ -3589,6 +3589,21 @@
     ]
   },
   {
+    "name": "Yunqi Remote Dev Desktop",
+    "url": "https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_tomcatmew",
+    "category": "sandbox",
+    "type": "website",
+    "desc": {
+      "en": "Paid hosted Windows desktop in the browser, one personal Windows account per user, with Claude Code, Codex and Cursor preinstalled.",
+      "zh": "付费的浏览器云端 Windows 桌面，每人一个专属 Windows 账号，预装 Claude Code、Codex、Cursor。"
+    },
+    "tags": [
+      "cloud-desktop",
+      "remote",
+      "paid"
+    ]
+  },
+  {
     "name": "Development containers (official)",
     "url": "https://code.claude.com/docs/en/devcontainer",
     "category": "sandbox",
