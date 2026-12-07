@@ -3594,8 +3594,8 @@
     "category": "sandbox",
     "type": "website",
     "desc": {
-      "en": "Paid hosted Windows desktop (Windows Server 2022) in the browser, one personal Windows account per user, with Claude Code, Codex and Cursor preinstalled; the desktop stays as you left it after you close the tab.",
-      "zh": "付费的浏览器云端 Windows 桌面（Windows Server 2022），每人一个专属 Windows 账号，预装 Claude Code、Codex、Cursor；关掉网页后桌面保持原样。"
+      "en": "Paid hosted Windows desktop in the browser, one personal Windows account per user, with Claude Code, Codex and Cursor preinstalled.",
+      "zh": "付费的浏览器云端 Windows 桌面，每人一个专属 Windows 账号，预装 Claude Code、Codex、Cursor。"
     },
     "tags": [
       "cloud-desktop",
