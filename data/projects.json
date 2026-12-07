@@ -3589,6 +3589,21 @@
     ]
   },
   {
+    "name": "Yunqi Remote Dev Desktop",
+    "url": "https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_tomcatmew",
+    "category": "sandbox",
+    "type": "website",
+    "desc": {
+      "en": "Paid hosted Linux desktop in the browser, one isolated account per user, with Claude Code preinstalled and tmux sessions that keep running after disconnect.",
+      "zh": "付费的浏览器云端 Linux 桌面，每位用户独立账号，预装 Claude Code，断开后 tmux 会话继续运行。"
+    },
+    "tags": [
+      "cloud-desktop",
+      "remote",
+      "paid"
+    ]
+  },
+  {
     "name": "Development containers (official)",
     "url": "https://code.claude.com/docs/en/devcontainer",
     "category": "sandbox",
