@@ -4735,6 +4735,23 @@
     "group": "productivity"
   },
   {
+    "name": "zas-agent",
+    "url": "https://github.com/soke1556/zas-agent",
+    "category": "mcp-servers",
+    "type": "repo",
+    "desc": {
+      "en": "Lets Claude Code send screenshots, logs and files to your phone through encrypted, self-deleting channels.",
+      "zh": "让 Claude Code 通过加密且到期自删的通道，把截图、日志和文件发到手机。"
+    },
+    "tags": [
+      "mcp",
+      "mobile",
+      "files"
+    ],
+    "featured": false,
+    "group": "productivity"
+  },
+  {
     "name": "xiaohongshu-mcp",
     "url": "https://github.com/xpzouying/xiaohongshu-mcp",
     "category": "mcp-servers",
