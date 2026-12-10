@@ -6924,6 +6924,23 @@
     "author": "Dmitry Brant"
   },
   {
+    "name": "Claude Code vs Codex: I use both (MikeGrid)",
+    "url": "https://mikegrid.com/claude-code-vs-codex/",
+    "category": "articles",
+    "type": "article",
+    "desc": {
+      "en": "A developer documents how Claude Code scopes tasks for Codex, with a five-file brief and a regression caught in review after tests passed.",
+      "zh": "开发者记录了如何用 Claude Code 为 Codex 界定任务，包括限定五个文件的任务说明，以及测试通过后在审阅中发现的回归问题。"
+    },
+    "tags": [
+      "claude-code",
+      "codex",
+      "workflow",
+      "case-study"
+    ],
+    "featured": false
+  },
+  {
     "name": "Anthropic Academy (Claude Academy)",
     "url": "https://academy.claude.com",
     "category": "courses",
