@@ -2710,6 +2710,22 @@
     ]
   },
   {
+    "name": "llmtap",
+    "url": "https://github.com/AshishAgrawal101/llmtap",
+    "category": "usage-monitoring",
+    "type": "repo",
+    "desc": {
+      "en": "Reads local Claude Code logs to identify likely causes of prompt cache rebuilds, including long pauses, model switches and conversation compaction.",
+      "zh": "读取本地 Claude Code 会话日志，分析提示词缓存重建的可能原因，包括长时间停顿、切换模型和压缩对话。"
+    },
+    "tags": [
+      "cli",
+      "prompt-caching",
+      "jsonl"
+    ],
+    "featured": false
+  },
+  {
     "name": "ccusage",
     "url": "https://github.com/ccusage/ccusage",
     "category": "usage-monitoring",
