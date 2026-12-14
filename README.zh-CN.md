@@ -9,9 +9,9 @@
 # Awesome Claude Code
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Resources](https://img.shields.io/badge/resources-555-d97757?style=flat-square)](#contents)
+[![Resources](https://img.shields.io/badge/resources-556-d97757?style=flat-square)](#contents)
 [![Website](https://img.shields.io/badge/website-online-2ea44f?style=flat-square)](https://tomcatmew.github.io/awesome-Claude-code/)
-[![Updated](https://img.shields.io/badge/updated-2026--12--14-blue?style=flat-square)](https://github.com/tomcatmew/awesome-Claude-code/commits/main)
+[![Updated](https://img.shields.io/badge/updated-2026--12--15-blue?style=flat-square)](https://github.com/tomcatmew/awesome-Claude-code/commits/main)
 [![Stars](https://img.shields.io/github/stars/tomcatmew/awesome-Claude-code?style=flat-square&color=yellow)](https://github.com/tomcatmew/awesome-Claude-code/stargazers)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 
@@ -26,7 +26,7 @@
 
 </div>
 
-> 共 **555** 个资源 · **41** 个分类 · **364** 个 GitHub 仓库，合计 **9.8M** Star · 更新于 **2026-12-14**
+> 共 **556** 个资源 · **41** 个分类 · **365** 个 GitHub 仓库，合计 **9.8M** Star · 更新于 **2026-12-15**
 >
 > **图例：** 🏆 精选 · ⭐ GitHub Star（每周自动更新）· 🇨🇳 国人/中文 · 🇯🇵 日本 · 🇰🇷 韩国 · 🗄️ 已归档 · 📘 文档 · 📝 文章 · 🎓 课程 · 📺 视频 · 💬 社区
 
@@ -60,8 +60,8 @@
   - [框架与方法论](#frameworks) <sub>19</sub> · [多代理与并行会话](#orchestration) <sub>26</sub> · [记忆与上下文](#memory-context) <sub>19</sub>
 - 🛠️ [工具链](#tooling) <sub>79</sub>
   - [用量与成本监控](#usage-monitoring) <sub>10</sub> · [状态栏 Statusline](#statusline) <sub>8</sub> · [图形界面、Web 与移动端](#gui-clients) <sub>10</sub> · [IDE 与编辑器集成](#ide) <sub>12</sub> · [模型路由与供应商切换](#routers-proxies) <sub>12</sub> · [沙箱与容器](#sandbox) <sub>9</sub> · [CI/CD 与 GitHub 自动化](#ci-cd) <sub>6</sub> · [日志、会话记录与可观测性](#observability) <sub>12</sub>
-- 🔌 [模型上下文协议 MCP](#mcp) <sub>81</sub>
-  - [MCP 服务器](#mcp-servers) <sub>55</sub> · [MCP SDK 与开发工具](#mcp-dev) <sub>15</sub> · [MCP 目录与注册表](#mcp-directories) <sub>11</sub>
+- 🔌 [模型上下文协议 MCP](#mcp) <sub>82</sub>
+  - [MCP 服务器](#mcp-servers) <sub>56</sub> · [MCP SDK 与开发工具](#mcp-dev) <sub>15</sub> · [MCP 目录与注册表](#mcp-directories) <sub>11</sub>
 - 🤖 [基于 Claude 构建](#building) <sub>73</sub>
   - [Agent SDK 项目](#agent-sdk) <sub>10</sub> · [电脑与浏览器操控](#computer-use) <sub>10</sub> · [支持 Claude 的编程代理](#coding-agents) <sub>18</sub> · [聊天客户端与应用](#chat-clients) <sub>18</sub> · [API 库与开发工具](#api-tools) <sub>17</sub>
 - 📚 [学习资源](#learning) <sub>70</sub>
@@ -548,6 +548,7 @@ _Claude 连接工具与数据的开放协议：热门服务器、SDK 与目录�
 - [draw.io MCP Server](https://github.com/jgraph/drawio-mcp) ⭐ 6k — JGraph 推出的 draw.io 官方 MCP 服务器，可在 draw.io 编辑器中创建和打开图表，并提供托管 MCP App。
 - [Excalidraw MCP App](https://github.com/excalidraw/excalidraw-mcp) ⭐ 5.8k — Excalidraw 官方 MCP App，可在 Claude 等支持 MCP Apps 的客户端中直接流式生成可编辑的手绘风格图表。
 - [Ableton MCP](https://github.com/ahujasid/ableton-mcp) ⭐ 3.6k — 让 Claude 控制 Ableton Live，创建音轨、加载乐器、编排片段并进行作曲。
+- [Kite MCP](https://github.com/kitedotnew/kite-agent-plugins) — Kite (kite.new) 托管 MCP 服务器与设计技能，让 Claude 在团队共同编辑的同一文件中绘制可编辑图层。
 
 **🗂️ 效率与知识管理**
 
