@@ -4665,6 +4665,23 @@
     "group": "design"
   },
   {
+    "name": "Kite MCP",
+    "url": "https://github.com/kitedotnew/kite-agent-plugins",
+    "category": "mcp-servers",
+    "type": "repo",
+    "desc": {
+      "en": "Hosted MCP server and design skill that let Claude draw editable layers on the Kite (kite.new) design canvas, in the same file the team edits.",
+      "zh": "Kite (kite.new) 托管 MCP 服务器与设计技能，让 Claude 在团队共同编辑的同一文件中绘制可编辑图层。"
+    },
+    "tags": [
+      "design",
+      "mcp",
+      "hosted",
+      "ui"
+    ],
+    "group": "design"
+  },
+  {
     "name": "Notion MCP Server",
     "url": "https://github.com/makenotion/notion-mcp-server",
     "category": "mcp-servers",
