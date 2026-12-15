@@ -8805,5 +8805,23 @@
       "resources"
     ],
     "region": "cn"
+  },
+  {
+    "name": "mee-know",
+    "url": "https://github.com/mee-ware/mee-know",
+    "category": "memory-context",
+    "type": "repo",
+    "desc": {
+      "en": "Local markdown knowledge base whose notes, rules, status and matching lines are injected into context before the model answers, through hooks in Claude Code, Codex, OpenCode and DeepSeek Harness.",
+      "zh": "本地 Markdown 知识库：通过 Claude Code、Codex、OpenCode 和 DeepSeek Harness 的钩子，在模型回答前把笔记、规则、状态和匹配内容注入上下文。"
+    },
+    "tags": [
+      "memory",
+      "markdown",
+      "knowledge-base",
+      "hooks",
+      "local"
+    ],
+    "featured": false
   }
 ]
