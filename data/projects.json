@@ -2710,6 +2710,22 @@
     ]
   },
   {
+    "name": "ClickHouse Loom",
+    "url": "https://github.com/ClickHouse/loom",
+    "category": "memory-context",
+    "type": "repo",
+    "desc": {
+      "en": "Self-hosted MCP memory server a team's Claude Code, Codex and Cursor agents share; lessons linked to code are flagged when it changes.",
+      "zh": "团队的 Claude Code、Codex 与 Cursor 共享的自托管 MCP 记忆服务器；与代码关联的经验在代码变更时会被标记。"
+    },
+    "tags": [
+      "mcp",
+      "memory",
+      "self-hosted"
+    ],
+    "featured": false
+  },
+  {
     "name": "ccusage",
     "url": "https://github.com/ccusage/ccusage",
     "category": "usage-monitoring",
