@@ -8805,5 +8805,23 @@
       "resources"
     ],
     "region": "cn"
+  },
+  {
+    "name": "Cerium",
+    "url": "https://github.com/CeriumHQ/cerium",
+    "category": "orchestration",
+    "type": "repo",
+    "desc": {
+      "en": "Local-first ADE where Claude Code, Codex, Cursor, OpenCode, Copilot and Devin collaborate in one thread with cross-lab review and failover.",
+      "zh": "本地优先的多代理开发环境，让 Claude Code、Codex、Cursor、OpenCode、Copilot 与 Devin 在同一会话协作，支持跨模型 Diff 审查与限额切换。"
+    },
+    "tags": [
+      "desktop",
+      "multi-agent",
+      "mcp",
+      "acp",
+      "worktree"
+    ],
+    "featured": false
   }
 ]
