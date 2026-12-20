@@ -4916,6 +4916,22 @@
     "group": "other"
   },
   {
+    "name": "ReMynd MCP",
+    "url": "https://github.com/move37-com/remynd-mcp",
+    "category": "mcp-servers",
+    "type": "repo",
+    "desc": {
+      "en": "MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd.",
+      "zh": "MIT 许可的 MCP 服务器，将 Claude Code、Codex 及各类 MCP 智能体连接到 ReMynd 在本地记录的屏幕历史。"
+    },
+    "tags": [
+      "memory",
+      "screen-history",
+      "local"
+    ],
+    "group": "memory"
+  },
+  {
     "name": "MCP Go SDK",
     "url": "https://github.com/modelcontextprotocol/go-sdk",
     "category": "mcp-dev",

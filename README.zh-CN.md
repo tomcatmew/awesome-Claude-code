@@ -9,9 +9,9 @@
 # Awesome Claude Code
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Resources](https://img.shields.io/badge/resources-555-d97757?style=flat-square)](#contents)
+[![Resources](https://img.shields.io/badge/resources-556-d97757?style=flat-square)](#contents)
 [![Website](https://img.shields.io/badge/website-online-2ea44f?style=flat-square)](https://tomcatmew.github.io/awesome-Claude-code/)
-[![Updated](https://img.shields.io/badge/updated-2026--12--14-blue?style=flat-square)](https://github.com/tomcatmew/awesome-Claude-code/commits/main)
+[![Updated](https://img.shields.io/badge/updated-2026--12--19-blue?style=flat-square)](https://github.com/tomcatmew/awesome-Claude-code/commits/main)
 [![Stars](https://img.shields.io/github/stars/tomcatmew/awesome-Claude-code?style=flat-square&color=yellow)](https://github.com/tomcatmew/awesome-Claude-code/stargazers)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 
@@ -26,7 +26,7 @@
 
 </div>
 
-> 共 **555** 个资源 · **41** 个分类 · **364** 个 GitHub 仓库，合计 **9.8M** Star · 更新于 **2026-12-14**
+> 共 **556** 个资源 · **41** 个分类 · **365** 个 GitHub 仓库，合计 **9.8M** Star · 更新于 **2026-12-19**
 >
 > **图例：** 🏆 精选 · ⭐ GitHub Star（每周自动更新）· 🇨🇳 国人/中文 · 🇯🇵 日本 · 🇰🇷 韩国 · 🗄️ 已归档 · 📘 文档 · 📝 文章 · 🎓 课程 · 📺 视频 · 💬 社区
 
@@ -60,8 +60,8 @@
   - [框架与方法论](#frameworks) <sub>19</sub> · [多代理与并行会话](#orchestration) <sub>26</sub> · [记忆与上下文](#memory-context) <sub>19</sub>
 - 🛠️ [工具链](#tooling) <sub>79</sub>
   - [用量与成本监控](#usage-monitoring) <sub>10</sub> · [状态栏 Statusline](#statusline) <sub>8</sub> · [图形界面、Web 与移动端](#gui-clients) <sub>10</sub> · [IDE 与编辑器集成](#ide) <sub>12</sub> · [模型路由与供应商切换](#routers-proxies) <sub>12</sub> · [沙箱与容器](#sandbox) <sub>9</sub> · [CI/CD 与 GitHub 自动化](#ci-cd) <sub>6</sub> · [日志、会话记录与可观测性](#observability) <sub>12</sub>
-- 🔌 [模型上下文协议 MCP](#mcp) <sub>81</sub>
-  - [MCP 服务器](#mcp-servers) <sub>55</sub> · [MCP SDK 与开发工具](#mcp-dev) <sub>15</sub> · [MCP 目录与注册表](#mcp-directories) <sub>11</sub>
+- 🔌 [模型上下文协议 MCP](#mcp) <sub>82</sub>
+  - [MCP 服务器](#mcp-servers) <sub>56</sub> · [MCP SDK 与开发工具](#mcp-dev) <sub>15</sub> · [MCP 目录与注册表](#mcp-directories) <sub>11</sub>
 - 🤖 [基于 Claude 构建](#building) <sub>73</sub>
   - [Agent SDK 项目](#agent-sdk) <sub>10</sub> · [电脑与浏览器操控](#computer-use) <sub>10</sub> · [支持 Claude 的编程代理](#coding-agents) <sub>18</sub> · [聊天客户端与应用](#chat-clients) <sub>18</sub> · [API 库与开发工具](#api-tools) <sub>17</sub>
 - 📚 [学习资源](#learning) <sub>70</sub>
@@ -568,6 +568,7 @@ _Claude 连接工具与数据的开放协议：热门服务器、SDK 与目录�
 
 - [Knowledge Graph Memory Server](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) — 官方参考服务器，以实体、关系和观察组成的本地知识图谱，为 Claude 提供持久记忆。
 - [Graphiti MCP Server](https://github.com/getzep/graphiti/tree/main/mcp_server) — Zep 基于 Graphiti 时序知识图谱构建的 MCP 服务器，为智能体提供可查询的持久长期记忆。
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) — MIT 许可的 MCP 服务器，将 Claude Code、Codex 及各类 MCP 智能体连接到 ReMynd 在本地记录的屏幕历史。
 
 **🤝 多模型与 AI**
 
