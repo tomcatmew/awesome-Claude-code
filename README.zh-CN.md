@@ -9,7 +9,7 @@
 # Awesome Claude Code
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Resources](https://img.shields.io/badge/resources-555-d97757?style=flat-square)](#contents)
+[![Resources](https://img.shields.io/badge/resources-556-d97757?style=flat-square)](#contents)
 [![Website](https://img.shields.io/badge/website-online-2ea44f?style=flat-square)](https://tomcatmew.github.io/awesome-Claude-code/)
 [![Updated](https://img.shields.io/badge/updated-2026--12--21-blue?style=flat-square)](https://github.com/tomcatmew/awesome-Claude-code/commits/main)
 [![Stars](https://img.shields.io/github/stars/tomcatmew/awesome-Claude-code?style=flat-square&color=yellow)](https://github.com/tomcatmew/awesome-Claude-code/stargazers)
@@ -26,7 +26,7 @@
 
 </div>
 
-> 共 **555** 个资源 · **41** 个分类 · **364** 个 GitHub 仓库，合计 **9.8M** Star · 更新于 **2026-12-21**
+> 共 **556** 个资源 · **41** 个分类 · **365** 个 GitHub 仓库，合计 **9.8M** Star · 更新于 **2026-12-21**
 >
 > **图例：** 🏆 精选 · ⭐ GitHub Star（每周自动更新）· 🇨🇳 国人/中文 · 🇯🇵 日本 · 🇰🇷 韩国 · 🗄️ 已归档 · 📘 文档 · 📝 文章 · 🎓 课程 · 📺 视频 · 💬 社区
 
@@ -68,8 +68,8 @@
   - [指南与教程](#guides) <sub>10</sub> · [必读文章](#articles) <sub>21</sub> · [课程](#courses) <sub>7</sub> · [提示词与提示工程](#prompts) <sub>4</sub> · [视频与频道](#videos) <sub>22</sub> · [资讯、播客与博客](#media) <sub>6</sub>
 - 🇨🇳 [中文社区](#chinese) <sub>53</sub>
   - [B 站视频与 UP 主](#cn-video) <sub>25</sub> · [中文文档与教程](#cn-guides) <sub>15</sub> · [中文社区平台](#cn-community) <sub>5</sub> · [国内模型接入 Claude Code](#cn-providers) <sub>8</sub>
-- 🌏 [全球社区](#community) <sub>25</sub>
-  - [社区与活动](#communities) <sub>13</sub> · [日语、韩语及其他语言](#intl-community) <sub>8</sub> · [相关 Awesome 列表](#awesome-lists) <sub>4</sub>
+- 🌏 [全球社区](#community) <sub>26</sub>
+  - [社区与活动](#communities) <sub>13</sub> · [日语、韩语及其他语言](#intl-community) <sub>8</sub> · [相关 Awesome 列表](#awesome-lists) <sub>5</sub>
 
 ---
 
@@ -989,6 +989,7 @@ _社区聚集地、日语/韩语等其他语言资源，以及相关的 Awesome 
 - [Awesome Claude Skills (ComposioHQ)](https://github.com/ComposioHQ/awesome-claude-skills) ⭐ 82k — 精选 Claude Skills、资源与工具清单，用于定制 Claude 工作流。
 - [awesome-agent-skills (Agent Skills 终极指南)](https://github.com/libukai/awesome-agent-skills) 🇨🇳 ⭐ 5.3k — 中文为主的 Agent Skills 终极指南：快速入门、资源推荐、精选技能与实用工具，聚焦 Claude 生态。
 - [awesome-claude-code (LangGPT 中文版)](https://github.com/LangGPT/awesome-claude-code) 🇨🇳 ⭐ 278 — LangGPT 社区（云中江树）整理的 Claude Code 精选资源列表，提供简体中文版，收录项目、提示词、智能体与命令。
+- [Awesome Web Scraping Skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills) — 精选的 Agent Skills 清单，教 Claude Code、Cursor、Codex 及其他 AI 智能体抓取网页。
 
 <div align="right"><a href="#top">↑ 返回顶部</a></div>
 

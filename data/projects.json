@@ -8805,5 +8805,21 @@
       "resources"
     ],
     "region": "cn"
+  },
+  {
+    "name": "Awesome Web Scraping Skills",
+    "url": "https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills",
+    "category": "awesome-lists",
+    "type": "repo",
+    "desc": {
+      "en": "Curated list of Agent Skills that teach Claude Code, Cursor, Codex and other AI agents to scrape the web.",
+      "zh": "精选的 Agent Skills 清单，教 Claude Code、Cursor、Codex 及其他 AI 智能体抓取网页。"
+    },
+    "tags": [
+      "awesome",
+      "skills",
+      "curated"
+    ],
+    "featured": false
   }
 ]

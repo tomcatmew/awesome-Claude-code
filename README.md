@@ -9,7 +9,7 @@
 # Awesome Claude Code
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Resources](https://img.shields.io/badge/resources-555-d97757?style=flat-square)](#contents)
+[![Resources](https://img.shields.io/badge/resources-556-d97757?style=flat-square)](#contents)
 [![Website](https://img.shields.io/badge/website-online-2ea44f?style=flat-square)](https://tomcatmew.github.io/awesome-Claude-code/)
 [![Updated](https://img.shields.io/badge/updated-2026--12--21-blue?style=flat-square)](https://github.com/tomcatmew/awesome-Claude-code/commits/main)
 [![Stars](https://img.shields.io/github/stars/tomcatmew/awesome-Claude-code?style=flat-square&color=yellow)](https://github.com/tomcatmew/awesome-Claude-code/stargazers)
@@ -26,7 +26,7 @@ If this list saves you time, a ⭐ helps other Claude Code users find it. Spotte
 
 </div>
 
-> **555** resources · **41** categories · **364** GitHub repos with **9.8M** total stars · updated **2026-12-21**
+> **556** resources · **41** categories · **365** GitHub repos with **9.8M** total stars · updated **2026-12-21**
 >
 > **Legend:** 🏆 top pick · ⭐ GitHub stars (refreshed weekly) · 🇨🇳 Chinese · 🇯🇵 Japanese · 🇰🇷 Korean · 🗄️ archived · 📘 docs · 📝 article · 🎓 course · 📺 video · 💬 community
 
@@ -68,8 +68,8 @@ New to Claude Code? These are the resources most people end up using.
   - [Guides & Tutorials](#guides) <sub>10</sub> · [Must-read Articles](#articles) <sub>21</sub> · [Courses](#courses) <sub>7</sub> · [Prompts & Prompt Engineering](#prompts) <sub>4</sub> · [Videos & Channels](#videos) <sub>22</sub> · [Newsletters, Podcasts & Blogs](#media) <sub>6</sub>
 - 🇨🇳 [Chinese Community](#chinese) <sub>53</sub>
   - [Bilibili Videos & Creators](#cn-video) <sub>25</sub> · [Chinese Docs & Guides](#cn-guides) <sub>15</sub> · [Chinese Communities](#cn-community) <sub>5</sub> · [Domestic Models for Claude Code](#cn-providers) <sub>8</sub>
-- 🌏 [Global Community](#community) <sub>25</sub>
-  - [Communities & Events](#communities) <sub>13</sub> · [Japanese, Korean & Other Languages](#intl-community) <sub>8</sub> · [Related Awesome Lists](#awesome-lists) <sub>4</sub>
+- 🌏 [Global Community](#community) <sub>26</sub>
+  - [Communities & Events](#communities) <sub>13</sub> · [Japanese, Korean & Other Languages](#intl-community) <sub>8</sub> · [Related Awesome Lists](#awesome-lists) <sub>5</sub>
 
 ---
 
@@ -989,6 +989,7 @@ _Where people hang out, plus resources in Japanese, Korean and other languages, 
 - [Awesome Claude Skills (ComposioHQ)](https://github.com/ComposioHQ/awesome-claude-skills) ⭐ 82k — Curated list of Claude Skills, resources and tools for customizing Claude workflows.
 - [awesome-agent-skills (Agent Skills 终极指南)](https://github.com/libukai/awesome-agent-skills) 🇨🇳 ⭐ 5.3k — Chinese-first ultimate guide to Agent Skills: quick start, resources, curated skills and toolkits for Claude and other agents.
 - [awesome-claude-code (LangGPT 中文版)](https://github.com/LangGPT/awesome-claude-code) 🇨🇳 ⭐ 278 — Claude Code curated resource list by LangGPT (Yunzhong Jiangshu) with a Simplified Chinese edition: projects, prompts, agents, commands.
+- [Awesome Web Scraping Skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills) — Curated list of Agent Skills that teach Claude Code, Cursor, Codex and other AI agents to scrape the web.
 
 <div align="right"><a href="#top">↑ back to top</a></div>
 
