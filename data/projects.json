@@ -8805,5 +8805,21 @@
       "resources"
     ],
     "region": "cn"
+  },
+  {
+    "name": "Ace Data Cloud Claude Code Plugins",
+    "url": "https://github.com/AceDataCloud/Skills",
+    "category": "plugins",
+    "type": "repo",
+    "desc": {
+      "en": "Claude Code marketplace with separate media, voice and search installs, backed by metered Ace Data Cloud APIs.",
+      "zh": "Claude Code 插件市场，可按需安装媒体、语音和搜索插件，实际调用使用 Ace Data Cloud 按量计费接口。"
+    },
+    "tags": [
+      "plugins",
+      "media",
+      "search"
+    ],
+    "featured": false
   }
 ]
