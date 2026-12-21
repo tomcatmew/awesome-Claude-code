@@ -3461,6 +3461,24 @@
     ]
   },
   {
+    "name": "ai-panel",
+    "url": "https://github.com/ai-dashboad/ai-panel",
+    "category": "routers-proxies",
+    "type": "repo",
+    "desc": {
+      "en": "MIT-licensed self-hosted AI API gateway in Go (Kratos) with a React console, offering OpenAI- and Anthropic-compatible endpoints for Claude Code, key-pool failover, rate limits, and prepaid usage billing.",
+      "zh": "MIT 协议、可自托管的 AI API 网关 / Token 中转站系统（Go + React），提供兼容 OpenAI 与 Anthropic 的接口，可供 Claude Code 接入，支持密钥池故障转移、限流与预付用量计费。"
+    },
+    "tags": [
+      "gateway",
+      "proxy",
+      "self-hosted",
+      "billing"
+    ],
+    "region": "cn",
+    "featured": false
+  },
+  {
     "name": "Claude Code Local",
     "url": "https://github.com/nicedreamzapp/claude-code-local",
     "category": "routers-proxies",
