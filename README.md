@@ -11,7 +11,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![Resources](https://img.shields.io/badge/resources-555-d97757?style=flat-square)](#contents)
 [![Website](https://img.shields.io/badge/website-online-2ea44f?style=flat-square)](https://tomcatmew.github.io/awesome-Claude-code/)
-[![Updated](https://img.shields.io/badge/updated-2026--12--14-blue?style=flat-square)](https://github.com/tomcatmew/awesome-Claude-code/commits/main)
+[![Updated](https://img.shields.io/badge/updated-2026--12--21-blue?style=flat-square)](https://github.com/tomcatmew/awesome-Claude-code/commits/main)
 [![Stars](https://img.shields.io/github/stars/tomcatmew/awesome-Claude-code?style=flat-square&color=yellow)](https://github.com/tomcatmew/awesome-Claude-code/stargazers)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 
@@ -26,7 +26,7 @@ If this list saves you time, a ⭐ helps other Claude Code users find it. Spotte
 
 </div>
 
-> **555** resources · **41** categories · **364** GitHub repos with **9.8M** total stars · updated **2026-12-14**
+> **555** resources · **41** categories · **364** GitHub repos with **9.8M** total stars · updated **2026-12-21**
 >
 > **Legend:** 🏆 top pick · ⭐ GitHub stars (refreshed weekly) · 🇨🇳 Chinese · 🇯🇵 Japanese · 🇰🇷 Korean · 🗄️ archived · 📘 docs · 📝 article · 🎓 course · 📺 video · 💬 community
 
@@ -36,18 +36,18 @@ New to Claude Code? These are the resources most people end up using.
 
 | Resource | What it is | Category |
 |---|---|---|
-| [**Claude Code**](https://github.com/anthropics/claude-code) ⭐ 159k | Anthropic's agentic coding tool for terminal, IDE, desktop and web; repo hosts issues, changelog, plugins and example configs. | [Official Repositories](#official-repos) |
+| [**Claude Code**](https://github.com/anthropics/claude-code) ⭐ 160k | Anthropic's agentic coding tool for terminal, IDE, desktop and web; repo hosts issues, changelog, plugins and example configs. | [Official Repositories](#official-repos) |
 | [**Claude Code Documentation**](https://code.claude.com/docs/en/overview) | Official Claude Code docs: install, CLAUDE.md memory, skills, hooks, subagents, MCP, plugins, settings, CI, routines and every surface. | [Official Docs & Courses](#official-learning) |
 | [**Best Practices for Claude Code**](https://code.claude.com/docs/en/best-practices) | Anthropic's canonical guide: give Claude verification, explore-plan-code, lean CLAUDE.md, context management, subagents, parallel sessions and fan-out. | [Official Docs & Courses](#official-learning) |
-| [**Anthropic Agent Skills**](https://github.com/anthropics/skills) ⭐ 208k | Anthropic's public repository of Agent Skills, including document skills (docx, pptx, xlsx, pdf), examples and the skill-creator. | [Official Repositories](#official-repos) |
-| [**Superpowers**](https://github.com/obra/superpowers) ⭐ 338k | Jesse Vincent's agentic skills framework and dev methodology: brainstorming, planning, TDD, debugging, subagent-driven development. Ships in the official plugin marketplace. | [Agent Skills](#skills) |
-| [**Claude Code Plugins (Official Directory)**](https://github.com/anthropics/claude-plugins-official) ⭐ 49.9k | Anthropic-managed marketplace of curated Claude Code plugins bundling skills, subagents, hooks and MCP servers. | [Official Repositories](#official-repos) |
-| [**Claude Code GitHub Action**](https://github.com/anthropics/claude-code-action) ⭐ 10.3k | Official GitHub Action that runs Claude Code on PRs and issues: responds to @claude mentions, reviews code and implements changes. | [Official Repositories](#official-repos) |
-| [**ccusage**](https://github.com/ccusage/ccusage) ⭐ 19.9k | Zero-install CLI (npx ccusage) that analyzes local Claude Code JSONL logs for daily, monthly, session and 5-hour-block token usage and cost. | [Usage & Cost Monitoring](#usage-monitoring) |
-| [**CC Switch**](https://github.com/farion1231/cc-switch) ⭐ 161k | Cross-platform desktop app for switching API providers and managing configs, MCP servers and skills for Claude Code, Codex, OpenCode and other CLI agents. | [Model Routers & Provider Switchers](#routers-proxies) |
+| [**Anthropic Agent Skills**](https://github.com/anthropics/skills) ⭐ 210k | Anthropic's public repository of Agent Skills, including document skills (docx, pptx, xlsx, pdf), examples and the skill-creator. | [Official Repositories](#official-repos) |
+| [**Superpowers**](https://github.com/obra/superpowers) ⭐ 342k | Jesse Vincent's agentic skills framework and dev methodology: brainstorming, planning, TDD, debugging, subagent-driven development. Ships in the official plugin marketplace. | [Agent Skills](#skills) |
+| [**Claude Code Plugins (Official Directory)**](https://github.com/anthropics/claude-plugins-official) ⭐ 50.3k | Anthropic-managed marketplace of curated Claude Code plugins bundling skills, subagents, hooks and MCP servers. | [Official Repositories](#official-repos) |
+| [**Claude Code GitHub Action**](https://github.com/anthropics/claude-code-action) ⭐ 10.4k | Official GitHub Action that runs Claude Code on PRs and issues: responds to @claude mentions, reviews code and implements changes. | [Official Repositories](#official-repos) |
+| [**ccusage**](https://github.com/ccusage/ccusage) ⭐ 20k | Zero-install CLI (npx ccusage) that analyzes local Claude Code JSONL logs for daily, monthly, session and 5-hour-block token usage and cost. | [Usage & Cost Monitoring](#usage-monitoring) |
+| [**CC Switch**](https://github.com/farion1231/cc-switch) ⭐ 163k | Cross-platform desktop app for switching API providers and managing configs, MCP servers and skills for Claude Code, Codex, OpenCode and other CLI agents. | [Model Routers & Provider Switchers](#routers-proxies) |
 | [**Spec Kit**](https://github.com/github/spec-kit) ⭐ 156k | GitHub's open-source spec-driven development toolkit: constitution, specify, plan, tasks and implement commands that work with Claude Code and other agents. | [Frameworks & Methodologies](#frameworks) |
-| [**Context7**](https://github.com/upstash/context7) ⭐ 66.4k | Upstash's MCP server and platform that feeds up-to-date, version-specific library documentation and code examples into the agent's context. | [MCP Servers](#mcp-servers) |
-| [**Learn Claude Code**](https://github.com/shareAI-lab/learn-claude-code) ⭐ 81.7k | Hands-on course building a nano Claude Code-like agent harness from scratch in Python, one mechanism per lesson; English, Chinese, Japanese. | [Guides & Tutorials](#guides) |
+| [**Context7**](https://github.com/upstash/context7) ⭐ 66.8k | Upstash's MCP server and platform that feeds up-to-date, version-specific library documentation and code examples into the agent's context. | [MCP Servers](#mcp-servers) |
+| [**Learn Claude Code**](https://github.com/shareAI-lab/learn-claude-code) ⭐ 81.9k | Hands-on course building a nano Claude Code-like agent harness from scratch in Python, one mechanism per lesson; English, Chinese, Japanese. | [Guides & Tutorials](#guides) |
 
 <a id="contents"></a>
 ## 📑 Contents
@@ -83,19 +83,19 @@ _Repositories, SDKs, docs and courses published by Anthropic and the Model Conte
 
 <sub>Claude Code itself, official actions, skills, cookbooks and quickstarts.</sub>
 
-- 🏆 **[Anthropic Agent Skills](https://github.com/anthropics/skills)** ⭐ 208k — Anthropic's public repository of Agent Skills, including document skills (docx, pptx, xlsx, pdf), examples and the skill-creator.
-- 🏆 **[Claude Code](https://github.com/anthropics/claude-code)** ⭐ 159k — Anthropic's agentic coding tool for terminal, IDE, desktop and web; repo hosts issues, changelog, plugins and example configs.
-- 🏆 **[Claude Cookbooks](https://github.com/anthropics/claude-cookbooks)** ⭐ 56.3k — Official notebooks and recipes for building with Claude: tool use, RAG, agents, Agent SDK, Managed Agents, skills, evals, multimodal.
-- 🏆 **[Claude Code Plugins (Official Directory)](https://github.com/anthropics/claude-plugins-official)** ⭐ 49.9k — Anthropic-managed marketplace of curated Claude Code plugins bundling skills, subagents, hooks and MCP servers.
-- 🏆 **[Claude Code GitHub Action](https://github.com/anthropics/claude-code-action)** ⭐ 10.3k — Official GitHub Action that runs Claude Code on PRs and issues: responds to @claude mentions, reviews code and implements changes.
-- [Claude for Financial Services](https://github.com/anthropics/financial-services) ⭐ 41.9k — Reference agents, skills and data connectors for finance workflows, installable as Cowork plugins or deployable via Managed Agents.
-- [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) ⭐ 38.1k — Official open-source plugins for knowledge workers using Claude Cowork, covering sales, finance, legal, support, marketing and more.
-- [Claude Quickstarts](https://github.com/anthropics/claude-quickstarts) ⭐ 22.6k — Deployable starter apps built on the Claude API, such as a customer support agent, financial analyst, computer-use and autonomous coding demos.
-- [Model Context Protocol Specification](https://github.com/modelcontextprotocol/modelcontextprotocol) ⭐ 9.9k — Specification and documentation source for MCP, the open protocol Anthropic created for connecting AI apps to tools and data.
+- 🏆 **[Anthropic Agent Skills](https://github.com/anthropics/skills)** ⭐ 210k — Anthropic's public repository of Agent Skills, including document skills (docx, pptx, xlsx, pdf), examples and the skill-creator.
+- 🏆 **[Claude Code](https://github.com/anthropics/claude-code)** ⭐ 160k — Anthropic's agentic coding tool for terminal, IDE, desktop and web; repo hosts issues, changelog, plugins and example configs.
+- 🏆 **[Claude Cookbooks](https://github.com/anthropics/claude-cookbooks)** ⭐ 56.6k — Official notebooks and recipes for building with Claude: tool use, RAG, agents, Agent SDK, Managed Agents, skills, evals, multimodal.
+- 🏆 **[Claude Code Plugins (Official Directory)](https://github.com/anthropics/claude-plugins-official)** ⭐ 50.3k — Anthropic-managed marketplace of curated Claude Code plugins bundling skills, subagents, hooks and MCP servers.
+- 🏆 **[Claude Code GitHub Action](https://github.com/anthropics/claude-code-action)** ⭐ 10.4k — Official GitHub Action that runs Claude Code on PRs and issues: responds to @claude mentions, reviews code and implements changes.
+- [Claude for Financial Services](https://github.com/anthropics/financial-services) ⭐ 42.1k — Reference agents, skills and data connectors for finance workflows, installable as Cowork plugins or deployable via Managed Agents.
+- [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) ⭐ 38.5k — Official open-source plugins for knowledge workers using Claude Cowork, covering sales, finance, legal, support, marketing and more.
+- [Claude Quickstarts](https://github.com/anthropics/claude-quickstarts) ⭐ 22.8k — Deployable starter apps built on the Claude API, such as a customer support agent, financial analyst, computer-use and autonomous coding demos.
+- [Model Context Protocol Specification](https://github.com/modelcontextprotocol/modelcontextprotocol) ⭐ 10k — Specification and documentation source for MCP, the open protocol Anthropic created for connecting AI apps to tools and data.
 - [Defending Code Reference Harness](https://github.com/anthropics/defending-code-reference-harness) ⭐ 8.1k — Claude Code skills for threat modeling, scanning, triage and patching, plus an autonomous recon-find-verify-report-patch security harness.
-- [Sandbox Runtime (srt)](https://github.com/anthropics/sandbox-runtime) ⭐ 7.5k — Lightweight OS-level sandbox enforcing filesystem and network restrictions on agents, MCP servers and commands without containers; built for Claude Code.
-- [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) ⭐ 7.3k — GitHub Action that uses Claude to analyze code changes for security vulnerabilities and comment findings on pull requests.
-- [Anthropic Dev Container Features](https://github.com/anthropics/devcontainer-features) ⭐ 319 — Official Dev Container Features for installing the Claude Code CLI into devcontainers and Codespaces.
+- [Sandbox Runtime (srt)](https://github.com/anthropics/sandbox-runtime) ⭐ 7.6k — Lightweight OS-level sandbox enforcing filesystem and network restrictions on agents, MCP servers and commands without containers; built for Claude Code.
+- [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) ⭐ 7.4k — GitHub Action that uses Claude to analyze code changes for security vulnerabilities and comment findings on pull requests.
+- [Anthropic Dev Container Features](https://github.com/anthropics/devcontainer-features) ⭐ 324 — Official Dev Container Features for installing the Claude Code CLI into devcontainers and Codespaces.
 
 <a id="official-sdks"></a>
 ### Official SDKs
@@ -104,16 +104,16 @@ _Repositories, SDKs, docs and courses published by Anthropic and the Model Conte
 
 - 🏆 **[MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)** ⭐ 25.2k — Official Python SDK for building Model Context Protocol servers and clients, including FastMCP-style server APIs.
 - 🏆 **[Claude Agent SDK (Python)](https://github.com/anthropics/claude-agent-sdk-python)** ⭐ 8.8k — Python SDK exposing Claude Code's agent loop, built-in tools, hooks, subagents, MCP and permissions for building custom agents.
-- [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) ⭐ 13.9k — Official TypeScript SDK for building Model Context Protocol servers and clients.
+- [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) ⭐ 14k — Official TypeScript SDK for building Model Context Protocol servers and clients.
 - [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) ⭐ 4.2k — Official Python client library for the Claude API, with sync/async clients, streaming, tool use helpers and the beta tool runner.
 - [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) ⭐ 2.2k — Official TypeScript/JavaScript client for the Claude API (@anthropic-ai/sdk), supporting Node, Deno, Bun and edge runtimes.
 - [Claude Agent SDK (TypeScript)](https://github.com/anthropics/claude-agent-sdk-typescript) ⭐ 1.9k — TypeScript SDK for building production agents on the same harness, tools and context management that power Claude Code.
 - [Anthropic Go SDK](https://github.com/anthropics/anthropic-sdk-go) ⭐ 1.3k — Official Go client library for the Claude API.
-- [ant: Claude API CLI](https://github.com/anthropics/anthropic-cli) ⭐ 775 — Official Go-based `ant` command-line tool for the Claude Platform: send messages, manage agents, sessions and files, script every endpoint.
-- [Anthropic Java SDK](https://github.com/anthropics/anthropic-sdk-java) ⭐ 398 — Official Java (and Kotlin-friendly) client library for the Claude API.
-- [Anthropic Ruby SDK](https://github.com/anthropics/anthropic-sdk-ruby) ⭐ 383 — Official Ruby client library for the Claude API.
-- [Anthropic C# SDK](https://github.com/anthropics/anthropic-sdk-csharp) ⭐ 351 — Official C#/.NET client library for the Claude API.
-- [Anthropic PHP SDK](https://github.com/anthropics/anthropic-sdk-php) ⭐ 204 — Official PHP client library for the Claude API.
+- [ant: Claude API CLI](https://github.com/anthropics/anthropic-cli) ⭐ 788 — Official Go-based `ant` command-line tool for the Claude Platform: send messages, manage agents, sessions and files, script every endpoint.
+- [Anthropic Java SDK](https://github.com/anthropics/anthropic-sdk-java) ⭐ 401 — Official Java (and Kotlin-friendly) client library for the Claude API.
+- [Anthropic Ruby SDK](https://github.com/anthropics/anthropic-sdk-ruby) ⭐ 384 — Official Ruby client library for the Claude API.
+- [Anthropic C# SDK](https://github.com/anthropics/anthropic-sdk-csharp) ⭐ 352 — Official C#/.NET client library for the Claude API.
+- [Anthropic PHP SDK](https://github.com/anthropics/anthropic-sdk-php) ⭐ 205 — Official PHP client library for the Claude API.
 
 <a id="official-learning"></a>
 ### Official Docs & Courses
@@ -124,7 +124,7 @@ _Repositories, SDKs, docs and courses published by Anthropic and the Model Conte
 - 🏆 **[Best Practices for Claude Code](https://code.claude.com/docs/en/best-practices)** 📘 — Anthropic's canonical guide: give Claude verification, explore-plan-code, lean CLAUDE.md, context management, subagents, parallel sessions and fan-out.
 - 🏆 **[Agent Skills Open Standard](https://agentskills.io)** 🌐 — Specification and docs for Agent Skills, the SKILL.md folder format originated by Anthropic and adopted by many agents.
 - 🏆 **[Model Context Protocol Docs](https://modelcontextprotocol.io)** 📘 — Official MCP website with concepts, architecture, server/client building guides, MCP Apps and security best practices.
-- [Code with Claude Workshops](https://github.com/anthropics/cwc-workshops) ⭐ 2.4k — Materials from Anthropic's Code with Claude workshops: model selection, multi-agent systems with skills and MCP, Managed Agents, memory, evals.
+- [Code with Claude Workshops](https://github.com/anthropics/cwc-workshops) ⭐ 2.5k — Materials from Anthropic's Code with Claude workshops: model selection, multi-agent systems with skills and MCP, Managed Agents, memory, evals.
 - [Agent SDK Documentation](https://code.claude.com/docs/en/agent-sdk/overview) 📘 — Official guide to the Claude Agent SDK: agent loop, tools, hooks, subagents, sessions, permissions, plugins, plus Python and TypeScript references.
 - [Claude Platform (API) Documentation](https://platform.claude.com/docs/en/home) 📘 — Official Claude Developer Platform docs: Messages API, models, tool use, prompt caching, structured outputs, Managed Agents, SDKs and release notes.
 - [Anthropic Engineering Blog](https://www.anthropic.com/engineering) 🌐 — Anthropic's engineering blog with deep dives on agents, context engineering, tools, skills, harnesses, sandboxing, evals and postmortems.
@@ -146,26 +146,26 @@ _Drop-in content that teaches Claude Code new tricks: skills, subagents, slash c
 
 <sub>Folders of instructions, scripts and resources that Claude loads on demand.</sub>
 
-- 🏆 **[mattpocock/skills](https://github.com/mattpocock/skills)** ⭐ 347k — Matt Pocock's personal skills for real engineers, including grill-me, tdd, diagnosing-bugs and handoff; among the most-installed skills on skills.sh.
-- 🏆 **[Superpowers](https://github.com/obra/superpowers)** ⭐ 338k — Jesse Vincent's agentic skills framework and dev methodology: brainstorming, planning, TDD, debugging, subagent-driven development. Ships in the official plugin marketplace.
-- 🏆 **[baoyu-skills](https://github.com/JimLiu/baoyu-skills)** 🇨🇳 ⭐ 28.4k — Baoyu's productivity skills for Claude Code and Codex: image generation, WeChat publishing, cover images, infographics, Xiaohongshu cards, slides and comics.
+- 🏆 **[mattpocock/skills](https://github.com/mattpocock/skills)** ⭐ 354k — Matt Pocock's personal skills for real engineers, including grill-me, tdd, diagnosing-bugs and handoff; among the most-installed skills on skills.sh.
+- 🏆 **[Superpowers](https://github.com/obra/superpowers)** ⭐ 342k — Jesse Vincent's agentic skills framework and dev methodology: brainstorming, planning, TDD, debugging, subagent-driven development. Ships in the official plugin marketplace.
+- 🏆 **[baoyu-skills](https://github.com/JimLiu/baoyu-skills)** 🇨🇳 ⭐ 28.6k — Baoyu's productivity skills for Claude Code and Codex: image generation, WeChat publishing, cover images, infographics, Xiaohongshu cards, slides and comics.
 - 🏆 **[skills.sh](https://skills.sh)** 🌐 — Vercel's open Agent Skills directory and install leaderboard; browse skills and install them into Claude Code and other agents with npx skills add.
-- [Ponytail](https://github.com/DietrichGebert/ponytail) ⭐ 213k — YAGNI skill and Claude Code plugin that makes your agent think like the laziest senior dev: write less code, avoid over-engineering.
-- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐ 164k — Design-intelligence skill that helps agents build professional UI/UX across multiple platforms and frameworks.
-- [Taste Skill](https://github.com/Leonxlnx/taste-skill) ⭐ 129k — Skills that give coding agents design taste: art direction, reference images and a browser check, steering away from generic AI-looking pages.
-- [Caveman](https://github.com/JuliusBrussee/caveman) ⭐ 127k — Skill plus proxy that makes coding agents talk like a caveman to cut output tokens; author benchmarks about one-third fewer session tokens.
-- [Agent Skills (addyosmani)](https://github.com/addyosmani/agent-skills) ⭐ 125k — Addy Osmani's production-grade engineering skills for AI coding agents: 24 lifecycle skills plus a using-agent-skills meta-skill.
-- [Humanizer](https://github.com/blader/humanizer) ⭐ 80.7k — Agent skill that detects and removes telltale signs of AI-generated writing from text.
-- [i-have-adhd](https://github.com/ayghri/i-have-adhd) ⭐ 66.5k — Skill that stops coding agents from burying the answer, producing ADHD-friendly, answer-first output; packaged as a Claude Code plugin.
-- [Marketing Skills](https://github.com/coreyhaines31/marketingskills) ⭐ 66.3k — Marketing skills for Claude Code and AI agents covering CRO, copywriting, SEO, analytics and growth engineering.
-- [Scientific Agent Skills (K-Dense)](https://github.com/K-Dense-AI/scientific-agent-skills) ⭐ 60.5k — 177+ science skills and access to 100+ scientific databases that turn Claude or any agent into an AI scientist. Formerly Claude Scientific Skills.
-- [Obsidian Skills](https://github.com/kepano/obsidian-skills) ⭐ 58.8k — Agent skills from Obsidian's CEO teaching agents the Obsidian CLI and open formats: Markdown, Bases and JSON Canvas.
-- [vercel-labs/skills (npx skills)](https://github.com/vercel-labs/skills) ⭐ 43.7k — CLI for the open agent skills ecosystem: add, list, find, update and remove skills across Claude Code, Codex, Cursor, OpenCode and 75+ agents.
-- [Awesome Agent Skills (VoltAgent)](https://github.com/VoltAgent/awesome-agent-skills) ⭐ 38.1k — Curated collection of 1,000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI and Cursor.
-- [Planning with Files](https://github.com/OthmanAdi/planning-with-files) ⭐ 28.6k — Persistent file-based planning skill for long-running agent tasks: plans live on disk to survive context loss, with session recovery and completion checks.
+- [Ponytail](https://github.com/DietrichGebert/ponytail) ⭐ 217k — YAGNI skill and Claude Code plugin that makes your agent think like the laziest senior dev: write less code, avoid over-engineering.
+- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐ 166k — Design-intelligence skill that helps agents build professional UI/UX across multiple platforms and frameworks.
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill) ⭐ 132k — Skills that give coding agents design taste: art direction, reference images and a browser check, steering away from generic AI-looking pages.
+- [Caveman](https://github.com/JuliusBrussee/caveman) ⭐ 128k — Skill plus proxy that makes coding agents talk like a caveman to cut output tokens; author benchmarks about one-third fewer session tokens.
+- [Agent Skills (addyosmani)](https://github.com/addyosmani/agent-skills) ⭐ 126k — Addy Osmani's production-grade engineering skills for AI coding agents: 24 lifecycle skills plus a using-agent-skills meta-skill.
+- [Humanizer](https://github.com/blader/humanizer) ⭐ 83.1k — Agent skill that detects and removes telltale signs of AI-generated writing from text.
+- [Marketing Skills](https://github.com/coreyhaines31/marketingskills) ⭐ 67.5k — Marketing skills for Claude Code and AI agents covering CRO, copywriting, SEO, analytics and growth engineering.
+- [i-have-adhd](https://github.com/ayghri/i-have-adhd) ⭐ 67.3k — Skill that stops coding agents from burying the answer, producing ADHD-friendly, answer-first output; packaged as a Claude Code plugin.
+- [Scientific Agent Skills (K-Dense)](https://github.com/K-Dense-AI/scientific-agent-skills) ⭐ 61.2k — 177+ science skills and access to 100+ scientific databases that turn Claude or any agent into an AI scientist. Formerly Claude Scientific Skills.
+- [Obsidian Skills](https://github.com/kepano/obsidian-skills) ⭐ 59.5k — Agent skills from Obsidian's CEO teaching agents the Obsidian CLI and open formats: Markdown, Bases and JSON Canvas.
+- [vercel-labs/skills (npx skills)](https://github.com/vercel-labs/skills) ⭐ 44.5k — CLI for the open agent skills ecosystem: add, list, find, update and remove skills across Claude Code, Codex, Cursor, OpenCode and 75+ agents.
+- [Awesome Agent Skills (VoltAgent)](https://github.com/VoltAgent/awesome-agent-skills) ⭐ 38.4k — Curated collection of 1,000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI and Cursor.
+- [Planning with Files](https://github.com/OthmanAdi/planning-with-files) ⭐ 28.7k — Persistent file-based planning skill for long-running agent tasks: plans live on disk to survive context loss, with session recovery and completion checks.
 - [Skill Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) ⭐ 15.5k — Skill authoring tool that converts documentation websites, GitHub repos and PDFs into Claude skills with automatic conflict detection.
-- [Trail of Bits Skills](https://github.com/trailofbits/skills) ⭐ 8.8k — Trail of Bits' Claude Code skills for security research, vulnerability detection and audit workflows.
-- [Claude_skills_zh-CN](https://github.com/LeastBit/Claude_skills_zh-CN) 🇨🇳 ⭐ 636 — Chinese-localized study edition of Anthropic's official skills repo (docx/pdf/pptx/xlsx, frontend design, etc.).
+- [Trail of Bits Skills](https://github.com/trailofbits/skills) ⭐ 9.1k — Trail of Bits' Claude Code skills for security research, vulnerability detection and audit workflows.
+- [Claude_skills_zh-CN](https://github.com/LeastBit/Claude_skills_zh-CN) 🇨🇳 ⭐ 639 — Chinese-localized study edition of Anthropic's official skills repo (docx/pdf/pptx/xlsx, frontend design, etc.).
 - [SkillsMP](https://skillsmp.com) 🌐 — Community skills marketplace indexing millions of open-source agent skills from GitHub, searchable by category or occupation, with REST API and MCP server.
 - [skill-creator (Anthropic)](https://github.com/anthropics/skills/tree/main/skills/skill-creator) — Anthropic's official meta-skill for creating, editing and evaluating new skills, bundled with scripts, references and an eval viewer.
 - [Claude Code docs: Extend Claude with skills](https://code.claude.com/docs/en/skills) 📘 — Official guide to writing SKILL.md skills in Claude Code; custom slash commands are now merged into skills, while .claude/commands still works.
@@ -175,9 +175,9 @@ _Drop-in content that teaches Claude Code new tricks: skills, subagents, slash c
 
 <sub>Specialised agents with their own prompt, tools and context window.</sub>
 
-- 🏆 **[The Agency (agency-agents)](https://github.com/msitarzewski/agency-agents)** ⭐ 175k — 'complete AI agency' of 230+ specialist agent personas with defined processes and deliverables; native .md files that drop into ~/.claude/agents.
-- 🏆 **[wshobson/agents](https://github.com/wshobson/agents)** ⭐ 43.6k — Multi-harness plugin marketplace with 200+ agents, 185 skills and 105 commands in 94 focused plugins for Claude Code, Codex, Cursor and more.
-- 🏆 **[awesome-claude-code-subagents (VoltAgent)](https://github.com/VoltAgent/awesome-claude-code-subagents)** ⭐ 27.3k — 161+ specialized Claude Code subagents in 10 categories, installable by category via the plugin marketplace or an interactive script.
+- 🏆 **[The Agency (agency-agents)](https://github.com/msitarzewski/agency-agents)** ⭐ 177k — 'complete AI agency' of 230+ specialist agent personas with defined processes and deliverables; native .md files that drop into ~/.claude/agents.
+- 🏆 **[wshobson/agents](https://github.com/wshobson/agents)** ⭐ 44k — Multi-harness plugin marketplace with 200+ agents, 185 skills and 105 commands in 94 focused plugins for Claude Code, Codex, Cursor and more.
+- 🏆 **[awesome-claude-code-subagents (VoltAgent)](https://github.com/VoltAgent/awesome-claude-code-subagents)** ⭐ 27.4k — 161+ specialized Claude Code subagents in 10 categories, installable by category via the plugin marketplace or an interactive script.
 - [contains-studio/agents](https://github.com/contains-studio/agents) ⭐ 12.4k — 37 studio-style agents across engineering, design, marketing, product, testing and operations departments for rapid app development.
 - [awesome-claude-agents (vijaythecoder)](https://github.com/vijaythecoder/awesome-claude-agents) ⭐ 4.4k — Orchestrated sub-agent dev team of 24 agents: orchestrators, framework specialists and universal experts that coordinate on features.
 - [lst97/claude-code-sub-agents](https://github.com/lst97/claude-code-sub-agents) ⭐ 1.7k — 33 specialized subagents for full-stack development, including an agent-organizer that dispatches tasks to the right expert.
@@ -204,13 +204,13 @@ _Drop-in content that teaches Claude Code new tricks: skills, subagents, slash c
 
 - 🏆 **[Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery)** ⭐ 4k — IndyDevDan's hands-on reference implementing every hook event with uv Python scripts: TTS, logging, security guards, status lines and subagent control.
 - 🏆 **[Claude Code docs: Hooks reference](https://code.claude.com/docs/en/hooks)** 📘 — Official hooks reference: 30+ lifecycle events (PreToolUse, Stop, SessionStart, PreCompact...) with command, HTTP, MCP, prompt and agent hook handlers.
-- [Destructive Command Guard (dcg)](https://github.com/Dicklesworthstone/destructive_command_guard) ⭐ 6.4k — Fast Rust PreToolUse hook that blocks dangerous git and shell commands (rm -rf, hard resets, force pushes) before agents execute them.
+- [Destructive Command Guard (dcg)](https://github.com/Dicklesworthstone/destructive_command_guard) ⭐ 6.5k — Fast Rust PreToolUse hook that blocks dangerous git and shell commands (rm -rf, hard resets, force pushes) before agents execute them.
 - [peon-ping](https://github.com/PeonPing/peon-ping) ⭐ 5.1k — Warcraft III Peon (and 165+ other) voice-line notifications when Claude Code finishes, needs permission or errors; also Codex, Cursor and IDEs.
 - [TDD Guard](https://github.com/nizos/tdd-guard) ⭐ 2.4k — Hook-based automated TDD enforcement for Claude Code: blocks implementation that skips failing tests or over-implements.
-- [CC Safety Net](https://github.com/kenryu42/cc-safety-net) ⭐ 2.2k — Pre-execution guard hook blocking destructive git and filesystem commands and sensitive-file access before tool calls run; supports many coding CLIs.
+- [CC Safety Net](https://github.com/kenryu42/cc-safety-net) ⭐ 2.3k — Pre-execution guard hook blocking destructive git and filesystem commands and sensitive-file access before tool calls run; supports many coding CLIs.
 - [Awesome Claude Code Mods](https://github.com/karanb192/awesome-claude-code-mods) ⭐ 1.2k — Community catalogue of public Claude Code mods (function hooks), scanned for what each can read, write, run or send over the network.
-- [karanb192/claude-code-hooks](https://github.com/karanb192/claude-code-hooks) ⭐ 596 — Hook collection plus installable plugin marketplace: dangerous-command blocking, secret protection, git safety, instructions audit, cost tracking and session logs.
-- [shanraisshan/claude-code-hooks](https://github.com/shanraisshan/claude-code-hooks) ⭐ 576 — Adds voice/sound feedback to every Claude Code hook event, tracking 30 hooks against recent Claude Code versions.
+- [karanb192/claude-code-hooks](https://github.com/karanb192/claude-code-hooks) ⭐ 607 — Hook collection plus installable plugin marketplace: dangerous-command blocking, secret protection, git safety, instructions audit, cost tracking and session logs.
+- [shanraisshan/claude-code-hooks](https://github.com/shanraisshan/claude-code-hooks) ⭐ 581 — Adds voice/sound feedback to every Claude Code hook event, tracking 30 hooks against recent Claude Code versions.
 - [cchooks](https://github.com/GowayLee/cchooks) ⭐ 131 — Python SDK for writing Claude Code hooks: parses stdin JSON, supports all event types, simple exit-code or advanced JSON control.
 - [Claude Code docs: Mods overview](https://code.claude.com/docs/en/plugins/mods/overview) 📘 — Docs for mods: plugins with in-process JavaScript/TypeScript hooks that can guard tool calls, add instant commands and draw panes in Claude Code's UI.
 - [Official sample mods (claude-code-playground)](https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods) — Anthropic's sample mods: token-weather context forecast, blast-radius guard for risky commands, and replay-theater for stepping through last-turn edits.
@@ -221,7 +221,7 @@ _Drop-in content that teaches Claude Code new tricks: skills, subagents, slash c
 
 <sub>Installable bundles of commands, agents, skills, hooks and MCP servers.</sub>
 
-- [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) ⭐ 96.4k — Claude Code plugin using a multi-agent pipeline to turn codebases or docs into interactive, queryable knowledge graphs.
+- [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) ⭐ 97.2k — Claude Code plugin using a multi-agent pipeline to turn codebases or docs into interactive, queryable knowledge graphs.
 - [Compound Engineering Plugin](https://github.com/EveryInc/compound-engineering-plugin) ⭐ 26.5k — Every's official compound engineering plugin: plan, work, review, compound loops where each unit of work makes the next easier.
 - [Claude Plugins Community](https://github.com/anthropics/claude-plugins-community) ⭐ 5k — Anthropic's read-only community marketplace mirror for Claude Code and Cowork; plugins submitted via web form and security-scanned before listing.
 - [Build with Claude](https://github.com/davepoon/buildwithclaude) ⭐ 3.9k — Hub and marketplace for Claude skills, agents, commands, hooks and plugins, with a discovery site at buildwithclaude.com.
@@ -238,8 +238,8 @@ _Drop-in content that teaches Claude Code new tricks: skills, subagents, slash c
 
 <sub>Starter kits, memory files, settings and output styles.</sub>
 
-- 🏆 **[ECC (Everything Claude Code)](https://github.com/affaan-m/ECC)** ⭐ 323k — Massive harness config system: 71 agents, 300+ skills, hooks, rules, memory and AgentShield security scanning for Claude Code, Codex, Cursor and more.
-- 🏆 **[Claude Code Templates (aitmpl)](https://github.com/davila7/claude-code-templates)** ⭐ 35k — CLI and aitmpl.com catalog to install agents, commands, settings, hooks, MCPs and skills, plus analytics, chat monitor and health check.
+- 🏆 **[ECC (Everything Claude Code)](https://github.com/affaan-m/ECC)** ⭐ 326k — Massive harness config system: 71 agents, 300+ skills, hooks, rules, memory and AgentShield security scanning for Claude Code, Codex, Cursor and more.
+- 🏆 **[Claude Code Templates (aitmpl)](https://github.com/davila7/claude-code-templates)** ⭐ 35.2k — CLI and aitmpl.com catalog to install agents, commands, settings, hooks, MCPs and skills, plus analytics, chat monitor and health check.
 - [Claude Code Infrastructure Showcase](https://github.com/diet103/claude-code-infrastructure-showcase) ⭐ 10.1k — Reference examples of a real Claude Code infrastructure: skill auto-activation via hooks, specialized agents and supporting configuration.
 - [Claude Code Showcase](https://github.com/ChrisWiles/claude-code-showcase) ⭐ 6.1k — Comprehensive example project configuration with hooks, skills, agents, commands and GitHub Actions workflows.
 - [Agent Rules Books](https://github.com/ciembor/agent-rules-books) ⭐ 3.5k — AGENTS.md rules and skills distilled from classic engineering books (clean code, refactoring, DDD, clean architecture) for Claude Code, Codex and Cursor.
@@ -247,7 +247,7 @@ _Drop-in content that teaches Claude Code new tricks: skills, subagents, slash c
 - [Trail of Bits Claude Code Config](https://github.com/trailofbits/claude-code-config) ⭐ 2.2k — Trail of Bits' opinionated security-minded defaults, documentation and workflows for Claude Code.
 - [claude-code-settings (feiskyer)](https://github.com/feiskyer/claude-code-settings) 🇨🇳 ⭐ 1.7k — Curated settings, skills, sub-agents and config templates for Claude Code: research, image generation, GitHub automation and more.
 - [Claude Code Development Kit](https://github.com/peterkrueck/Claude-Code-Development-Kit) ⭐ 1.4k — Structured workflow kit for beginner and intermediate users: tiered documentation, CLAUDE.md context, hooks and commands, with tutorial and installer.
-- [Awesome CLAUDE.md](https://github.com/josix/awesome-claude-md) ⭐ 650 — Curated collection of exemplary CLAUDE.md files from public GitHub projects, with analyses, best practices and templates.
+- [Awesome CLAUDE.md](https://github.com/josix/awesome-claude-md) ⭐ 653 — Curated collection of exemplary CLAUDE.md files from public GitHub projects, with analyses, best practices and templates.
 - [Claude Code docs: Output styles](https://code.claude.com/docs/en/output-styles) 📘 — Official guide to output styles: markdown files that change how Claude responds, with built-in styles and custom styles in .claude/output-styles.
 - [AGENTS.md](https://agents.md) 🌐 — Open 'README for agents' instruction-file format stewarded by the Agentic AI Foundation; Claude Code can load AGENTS.md as project instructions.
 
@@ -266,46 +266,46 @@ _Methodologies and runners for working with Claude Code at scale: spec-driven de
 <sub>Opinionated systems for planning, specifying and shipping with agents.</sub>
 
 - 🏆 **[Spec Kit](https://github.com/github/spec-kit)** ⭐ 156k — GitHub's open-source spec-driven development toolkit: constitution, specify, plan, tasks and implement commands that work with Claude Code and other agents.
-- 🏆 **[BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)** ⭐ 56.7k — Breakthrough Method for Agile AI-Driven Development: role-based agents (analyst, PM, architect, dev, QA) producing planning docs and stories across the SDLC.
-- 🏆 **[GSD Core (Get Shit Done)](https://github.com/open-gsd/gsd-core)** ⭐ 12.3k — Lightweight meta-prompting, context-engineering and spec-driven development system guiding agents through a repeatable phase loop; continuation of get-shit-done.
-- [OpenSpec](https://github.com/Fission-AI/OpenSpec) ⭐ 77.1k — Lightweight spec-driven development for AI coding assistants built around proposing, reviewing and archiving change deltas; strong fit for brownfield codebases.
+- 🏆 **[BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)** ⭐ 57.1k — Breakthrough Method for Agile AI-Driven Development: role-based agents (analyst, PM, architect, dev, QA) producing planning docs and stories across the SDLC.
+- 🏆 **[GSD Core (Get Shit Done)](https://github.com/open-gsd/gsd-core)** ⭐ 12.5k — Lightweight meta-prompting, context-engineering and spec-driven development system guiding agents through a repeatable phase loop; continuation of get-shit-done.
+- [OpenSpec](https://github.com/Fission-AI/OpenSpec) ⭐ 77.5k — Lightweight spec-driven development for AI coding assistants built around proposing, reviewing and archiving change deltas; strong fit for brownfield codebases.
 - [Task Master](https://github.com/eyaltoledano/claude-task-master) ⭐ 28.6k — AI-powered task management that parses PRDs into dependency-aware tasks, usable via MCP or CLI in Claude Code, Cursor and other editors.
-- [Archon](https://github.com/coleam00/Archon) ⭐ 24.1k — Workflow engine defining plan, implement, validate and PR steps in YAML so Claude Code, Codex or Pi runs are deterministic and repeatable.
-- [Plannotator](https://github.com/backnotprop/plannotator) ⭐ 17.4k — Visual tool to annotate and review agent plans and code diffs, sharing them with teammates and sending feedback back to the agent in one click.
+- [Archon](https://github.com/coleam00/Archon) ⭐ 24.2k — Workflow engine defining plan, implement, validate and PR steps in YAML so Claude Code, Codex or Pi runs are deterministic and repeatable.
+- [Plannotator](https://github.com/backnotprop/plannotator) ⭐ 17.7k — Visual tool to annotate and review agent plans and code diffs, sharing them with teammates and sending feedback back to the agent in one click.
 - [Trellis](https://github.com/mindfold-ai/Trellis) 🇨🇳 ⭐ 15.2k — Team-oriented agent harness that splits giant CLAUDE.md into progressive specs, tasks, workflows and memory, injected via hooks for Claude Code, Cursor, Codex.
 - [Harness](https://github.com/revfactory/harness) ⭐ 9.5k — Claude Code meta-skill plugin that turns a plain-language request into a domain-specific agent team plus the skills and orchestration they need.
 - [CCPM](https://github.com/automazeio/ccpm) ⭐ 8.5k — Project management system for Claude Code using GitHub Issues and git worktrees: PRDs become epics and tasks executed by parallel agents.
 - [AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks) ⭐ 7.8k — Simple markdown prompt set guiding agents from PRD creation to task lists to step-by-step, reviewable implementation.
-- [Ouroboros](https://github.com/Q00/ouroboros) ⭐ 6.4k — Spec-first 'Agent OS' plugin running an interview, spec, execute, evaluate and evolve loop with staged evaluation, served over MCP.
+- [Ouroboros](https://github.com/Q00/ouroboros) ⭐ 6.5k — Spec-first 'Agent OS' plugin running an interview, spec, execute, evaluate and evolve loop with staged evaluation, served over MCP.
 - [Agent OS](https://github.com/buildermethods/agent-os) ⭐ 5.7k — Builder Methods' system for injecting codebase standards into agents and writing better specs for spec-driven development.
 - [Spec Workflow MCP](https://github.com/Pimzino/spec-workflow-mcp) ⭐ 4.3k — MCP server providing structured spec-driven workflow tools, with a real-time web dashboard and VS Code extension for tracking progress.
 - [Claude Code Harness](https://github.com/Chachamaru127/claude-code-harness) ⭐ 3.2k — Plan-work-review development harness for Claude Code that keeps specs in spec.md and tasks in Plans.md, driven by verb-based skills.
 - [Advanced Context Engineering for Coding Agents](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents) ⭐ 2.9k — HumanLayer's write-ups and benchmarks on context engineering for coding agents, covering research-plan-implement workflows for large codebases.
 - [PRP (Product Requirement Prompts)](https://github.com/Wirasm/prp) ⭐ 2.3k — Prompts, commands and workflows for agentic engineering built on Product Requirement Prompts: context-rich specs that let Claude Code ship in one pass.
 - [claude-code-cookbook](https://github.com/wasabeef/claude-code-cookbook) 🇯🇵 ⭐ 1.1k — Collection of Claude Code commands, roles and hooks settings, with docs in Japanese, English and six other languages.
-- [tsumiki](https://github.com/classmethod/tsumiki) 🇯🇵 ⭐ 976 — Classmethod's AI-driven development framework, installed as a Claude Code plugin, from requirements through implementation.
+- [tsumiki](https://github.com/classmethod/tsumiki) 🇯🇵 ⭐ 975 — Classmethod's AI-driven development framework, installed as a Claude Code plugin, from requirements through implementation.
 
 <a id="orchestration"></a>
 ### Multi-Agent & Parallel Sessions
 
 <sub>Run many Claude Code sessions side by side, in worktrees, in the background or as a swarm.</sub>
 
-- 🏆 **[Orca](https://github.com/stablyai/orca)** ⭐ 183k — MIT-licensed desktop orchestrator with mobile companion for running fleets of Claude Code, Codex and other CLI agents side by side in worktrees.
-- 🏆 **[Ruflo (formerly Claude Flow)](https://github.com/ruvnet/ruflo)** ⭐ 84.3k — Agent harness for deploying multi-agent swarms and autonomous workflows, with adaptive memory, federation and vector RAG; originally built around Claude Code.
+- 🏆 **[Orca](https://github.com/stablyai/orca)** ⭐ 201k — MIT-licensed desktop orchestrator with mobile companion for running fleets of Claude Code, Codex and other CLI agents side by side in worktrees.
+- 🏆 **[Ruflo (formerly Claude Flow)](https://github.com/ruvnet/ruflo)** ⭐ 84.9k — Agent harness for deploying multi-agent swarms and autonomous workflows, with adaptive memory, federation and vector RAG; originally built around Claude Code.
 - 🏆 **[Claude Squad](https://github.com/smtg-ai/claude-squad)** ⭐ 9k — Terminal app managing multiple Claude Code, Codex, OpenCode or Amp sessions in tmux, each isolated in its own git worktree.
-- [Paperclip](https://github.com/paperclipai/paperclip) ⭐ 122k — Self-hosted platform that orchestrates Claude Code and other agents into a 'company' with org charts, ticket tracking, budgets and governance.
-- [Multica](https://github.com/multica-ai/multica) ⭐ 60.4k — Self-hostable workspace where you assign issues to coding agents such as Claude Code, which report progress and blockers like teammates.
-- [herdr](https://github.com/herdrdev/herdr) ⭐ 55.5k — Rust terminal runtime that keeps coding-agent sessions alive in the background, flags panes as working, blocked or idle, and lets agents control each other.
+- [Paperclip](https://github.com/paperclipai/paperclip) ⭐ 123k — Self-hosted platform that orchestrates Claude Code and other agents into a 'company' with org charts, ticket tracking, budgets and governance.
+- [Multica](https://github.com/multica-ai/multica) ⭐ 61.1k — Self-hostable workspace where you assign issues to coding agents such as Claude Code, which report progress and blockers like teammates.
+- [herdr](https://github.com/herdrdev/herdr) ⭐ 56.1k — Rust terminal runtime that keeps coding-agent sessions alive in the background, flags panes as working, blocked or idle, and lets agents control each other.
 - [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) 🇰🇷 ⭐ 41.4k — Teams-first multi-agent orchestration layer for Claude Code with Team, Autopilot, Execute and Verify modes plus tmux workers for other CLIs.
-- [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) ⭐ 29k — Kanban board for planning, running and reviewing Claude Code, Codex and other coding agents, each working in an isolated worktree.
-- [Paseo](https://github.com/getpaseo/paseo) ⭐ 28.1k — Apache-2.0 agentic development environment for running multiple coding agents, including Claude Code, in worktrees from desktop, mobile, web or CLI.
+- [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) ⭐ 29.1k — Kanban board for planning, running and reviewing Claude Code, Codex and other coding agents, each working in an isolated worktree.
+- [Paseo](https://github.com/getpaseo/paseo) ⭐ 28.5k — Apache-2.0 agentic development environment for running multiple coding agents, including Claude Code, in worktrees from desktop, mobile, web or CLI.
 - [Ralph](https://github.com/snarktank/ralph) ⭐ 22.5k — Autonomous AI agent loop that runs a coding agent repeatedly with fresh context until every PRD item is complete.
-- [Gas Town](https://github.com/gastownhall/gastown) ⭐ 19.1k — Steve Yegge's multi-agent workspace manager coordinating many Claude Code agents with git-backed work state, agent mail and a merge queue.
-- [Superset](https://github.com/superset-sh/superset) ⭐ 17.4k — Agentic IDE and terminal for orchestrating many Claude Code and Codex agents in parallel across git worktrees.
+- [Gas Town](https://github.com/gastownhall/gastown) ⭐ 19.2k — Steve Yegge's multi-agent workspace manager coordinating many Claude Code agents with git-backed work state, agent mail and a merge queue.
+- [Superset](https://github.com/superset-sh/superset) ⭐ 17.6k — Agentic IDE and terminal for orchestrating many Claude Code and Codex agents in parallel across git worktrees.
 - [cc-connect](https://github.com/chenhg5/cc-connect) 🇨🇳 ⭐ 16.7k — Bridges local Claude Code and other coding agents to Feishu, DingTalk, Slack, Telegram, Discord, WeCom, LINE, QQ and other chat platforms.
-- [Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) ⭐ 15.8k — Runs and supervises teams of coding agents, including Claude Code, from planning through merge across many harnesses and platforms.
+- [Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) ⭐ 16.1k — Runs and supervises teams of coding agents, including Claude Code, from planning through merge across many harnesses and platforms.
 - [Aperant (formerly Auto Claude)](https://github.com/AndyMik90/Aperant) ⭐ 14.6k — Autonomous multi-session coding desktop app running up to 12 agent terminals with planning and a QA loop.
-- [Worktrunk](https://github.com/max-sixty/worktrunk) ⭐ 13k — Rust CLI for git worktree management designed for parallel AI agent workflows.
+- [Worktrunk](https://github.com/max-sixty/worktrunk) ⭐ 13.1k — Rust CLI for git worktree management designed for parallel AI agent workflows.
 - [Ralph for Claude Code](https://github.com/frankbria/ralph-claude-code) ⭐ 9.8k — Autonomous development loop for Claude Code with intelligent exit detection and safeguards against runaway iterations.
 - [Emdash](https://github.com/generalaction/emdash) ⭐ 6.4k — Open-source agentic development environment from a YC W26 team, running multiple coding agents in parallel across providers.
 - [CCG Workflow](https://github.com/fengshao1227/ccg-workflow) 🇨🇳 ⭐ 6k — Multi-model workflow engine: Claude Code orchestrates Codex and Gemini (and others) via a single /ccg:go command, with zero-write safety for external models.
@@ -322,25 +322,25 @@ _Methodologies and runners for working with Claude Code at scale: spec-driven de
 
 <sub>Persistent memory, codebase indexing and context engineering.</sub>
 
-- 🏆 **[claude-mem](https://github.com/thedotmack/claude-mem)** ⭐ 123k — Persistent memory plugin that captures Claude Code session activity via hooks, compresses it with AI and injects relevant context into future sessions.
-- 🏆 **[Serena](https://github.com/oraios/serena)** 🇩🇪 ⭐ 32.2k — MCP toolkit giving coding agents IDE-like semantic code retrieval and symbol-level editing via language servers; a popular Claude Code companion.
-- 🏆 **[Beads](https://github.com/gastownhall/beads)** ⭐ 29.6k — Steve Yegge's git-backed issue tracker that gives coding agents durable memory of work items, dependencies and progress.
-- [Graphify](https://github.com/Graphify-Labs/graphify) ⭐ 161k — Turns code, docs, SQL schemas, configs and PDFs into a queryable knowledge graph; installs a /graphify skill for Claude Code.
-- [Headroom](https://github.com/headroomlabs-ai/headroom) ⭐ 82.1k — Compression layer that shrinks tool outputs, logs, files and RAG chunks before they reach the model, reducing token use for coding agents.
-- [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ⭐ 50k — Code intelligence MCP server that indexes codebases into a persistent knowledge graph for fast, token-efficient structural queries.
-- [context-mode](https://github.com/mksglu/context-mode) ⭐ 40.2k — Claude Code plugin and MCP server that keeps bulky tool output out of context, persists session state in SQLite and restores it after compaction.
+- 🏆 **[claude-mem](https://github.com/thedotmack/claude-mem)** ⭐ 124k — Persistent memory plugin that captures Claude Code session activity via hooks, compresses it with AI and injects relevant context into future sessions.
+- 🏆 **[Serena](https://github.com/oraios/serena)** 🇩🇪 ⭐ 32.4k — MCP toolkit giving coding agents IDE-like semantic code retrieval and symbol-level editing via language servers; a popular Claude Code companion.
+- 🏆 **[Beads](https://github.com/gastownhall/beads)** ⭐ 29.8k — Steve Yegge's git-backed issue tracker that gives coding agents durable memory of work items, dependencies and progress.
+- [Graphify](https://github.com/Graphify-Labs/graphify) ⭐ 163k — Turns code, docs, SQL schemas, configs and PDFs into a queryable knowledge graph; installs a /graphify skill for Claude Code.
+- [Headroom](https://github.com/headroomlabs-ai/headroom) ⭐ 82.4k — Compression layer that shrinks tool outputs, logs, files and RAG chunks before they reach the model, reducing token use for coding agents.
+- [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ⭐ 50.2k — Code intelligence MCP server that indexes codebases into a persistent knowledge graph for fast, token-efficient structural queries.
+- [context-mode](https://github.com/mksglu/context-mode) ⭐ 43.5k — Claude Code plugin and MCP server that keeps bulky tool output out of context, persists session state in SQLite and restores it after compaction.
 - [code-review-graph](https://github.com/tirth8205/code-review-graph) ⭐ 33.2k — Local code-intelligence graph for MCP and CLI that helps AI tools read only the code that matters, cutting token use.
-- [Repomix](https://github.com/yamadashy/repomix) 🇯🇵 ⭐ 29.9k — Packs an entire repository into a single AI-friendly file for feeding to LLMs, available as a CLI and MCP server.
-- [Claude Obsidian](https://github.com/AgriciDaniel/claude-obsidian) ⭐ 17.1k — Obsidian plus Claude Code 'second brain' that files sources into a self-organizing, linked markdown knowledge graph.
+- [Repomix](https://github.com/yamadashy/repomix) 🇯🇵 ⭐ 30k — Packs an entire repository into a single AI-friendly file for feeding to LLMs, available as a CLI and MCP server.
+- [Claude Obsidian](https://github.com/AgriciDaniel/claude-obsidian) ⭐ 17.3k — Obsidian plus Claude Code 'second brain' that files sources into a self-organizing, linked markdown knowledge graph.
 - [Claude Context](https://github.com/zilliztech/claude-context) 🇨🇳 ⭐ 12.8k — Zilliz's semantic code-search MCP server that indexes an entire codebase into a vector database as context for coding agents.
-- [Trail-Code](https://github.com/trailhq/Trail-Code) ⭐ 11.8k — Self-learning context layer pairing a tree-sitter code graph with saved team learnings, injected into Claude Code via hooks and an MCP server.
-- [Autoharness](https://github.com/tigerless-labs/autoharness) ⭐ 10k — Self-learning skill layer for Claude Code: hooks capture sessions and a background reflector distills, updates and prunes skills in .claude/skills.
+- [Trail-Code](https://github.com/trailhq/Trail-Code) ⭐ 11.9k — Self-learning context layer pairing a tree-sitter code graph with saved team learnings, injected into Claude Code via hooks and an MCP server.
+- [Autoharness](https://github.com/tigerless-labs/autoharness) ⭐ 8.7k — Self-learning skill layer for Claude Code: hooks capture sessions and a background reflector distills, updates and prunes skills in .claude/skills.
 - [Engram](https://github.com/Gentleman-Programming/engram) ⭐ 8.6k — Agent-agnostic persistent memory system shipped as a single Go binary with SQLite storage and an MCP interface.
 - [Continuous Claude v3](https://github.com/parcadei/Continuous-Claude-v3) ⭐ 4k — Context management for Claude Code using hooks, ledgers, handoffs and isolated agents to preserve state across compactions and sessions.
 - [Ruler](https://github.com/intellectronica/ruler) ⭐ 3k — Applies one source of rules to all coding agents, generating and syncing CLAUDE.md, AGENTS.md and other agent instruction files.
 - [Claude Supermemory](https://github.com/supermemoryai/claude-supermemory) ⭐ 2.8k — Plugin that lets Claude Code learn in real time and recall knowledge across sessions using Supermemory.
 - [Claude Reflect](https://github.com/BayramAnnakov/claude-reflect) ⭐ 2k — Self-learning system that captures your corrections during sessions and syncs them into CLAUDE.md and AGENTS.md.
-- [rulesync](https://github.com/dyoshikawa/rulesync) 🇯🇵 ⭐ 1.7k — CLI that generates and syncs rules and configuration files for Claude Code and other AI coding agents from a single source.
+- [rulesync](https://github.com/dyoshikawa/rulesync) 🇯🇵 ⭐ 1.8k — CLI that generates and syncs rules and configuration files for Claude Code and other AI coding agents from a single source.
 
 <div align="right"><a href="#top">↑ back to top</a></div>
 
@@ -356,11 +356,11 @@ _Everything around the CLI: usage tracking, statuslines, GUIs, editor integratio
 
 <sub>Track tokens, costs and rate-limit windows.</sub>
 
-- 🏆 **[CodexBar](https://github.com/steipete/CodexBar)** ⭐ 23.7k — macOS menu bar app by Peter Steinberger showing usage stats and limits for Claude Code and OpenAI Codex without logging in.
-- 🏆 **[ccusage](https://github.com/ccusage/ccusage)** 🇯🇵 ⭐ 19.9k — Zero-install CLI (npx ccusage) that analyzes local Claude Code JSONL logs for daily, monthly, session and 5-hour-block token usage and cost.
-- [CodeBurn](https://github.com/getagentseal/codeburn) ⭐ 12.1k — Free local tool tracking token usage and cost across 37 AI coding tools, broken down by project, model and task, flagging token waste.
+- 🏆 **[CodexBar](https://github.com/steipete/CodexBar)** ⭐ 23.9k — macOS menu bar app by Peter Steinberger showing usage stats and limits for Claude Code and OpenAI Codex without logging in.
+- 🏆 **[ccusage](https://github.com/ccusage/ccusage)** 🇯🇵 ⭐ 20k — Zero-install CLI (npx ccusage) that analyzes local Claude Code JSONL logs for daily, monthly, session and 5-hour-block token usage and cost.
+- [CodeBurn](https://github.com/getagentseal/codeburn) ⭐ 12.2k — Free local tool tracking token usage and cost across 37 AI coding tools, broken down by project, model and task, flagging token waste.
 - [Claude Code Usage Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) ⭐ 8.8k — Real-time terminal monitor for Claude Code usage with burn-rate predictions, plan-limit warnings and session reset tracking.
-- [Tokscale](https://github.com/junhoyeo/tokscale) 🇰🇷 ⭐ 6k — Terminal tool that tracks token usage across AI coding agents including Claude Code, with an optional global usage leaderboard.
+- [Tokscale](https://github.com/junhoyeo/tokscale) 🇰🇷 ⭐ 6.1k — Terminal tool that tracks token usage across AI coding agents including Claude Code, with an optional global usage leaderboard.
 - [Claude Usage Tracker](https://github.com/hamed-elfayome/Claude-Usage-Tracker) ⭐ 3.9k — Native Swift/SwiftUI macOS menu bar app that tracks Claude session and weekly usage limits in real time.
 - [Clawdmeter](https://github.com/HermannBjorgvin/Clawdmeter) ⭐ 2.4k — ESP32-powered hardware display that shows your Claude Code usage on a small desk screen.
 - [claude-usage](https://github.com/phuryn/claude-usage) ⭐ 2.4k — Local dashboard tracking Claude Code token usage, costs and session history, aimed at Pro and Max subscribers.
@@ -377,8 +377,8 @@ _Everything around the CLI: usage tracking, statuslines, GUIs, editor integratio
 - [CCometixLine](https://github.com/Haleclipse/CCometixLine) 🇨🇳 ⭐ 3.6k — High-performance Rust statusline for Claude Code with git, model and context segments, TUI theme configuration and Claude Code enhancement utilities.
 - [claude-powerline](https://github.com/Owloops/claude-powerline) ⭐ 1.2k — Vim-style powerline statusline for Claude Code with real-time usage and cost tracking, git integration and custom themes.
 - [cc-statusline](https://github.com/chongdashu/cc-statusline) ⭐ 647 — Interactive setup tool that generates and installs an informative Claude Code statusline script showing model, directory, git, context and cost.
-- [claude-code-statusline (rz1989s)](https://github.com/rz1989s/claude-code-statusline) ⭐ 479 — Feature-rich Claude Code statusline with flexible multi-line layouts, real-time cost tracking, MCP status and configurable themes.
-- [claude-statusbar (claude-code-usage-bar)](https://github.com/leeguooooo/claude-code-usage-bar) ⭐ 396 — Lightweight statusline showing 5-hour and 7-day rate-limit usage with reset countdowns, context window, prompt-cache expiry and session cost.
+- [claude-code-statusline (rz1989s)](https://github.com/rz1989s/claude-code-statusline) ⭐ 478 — Feature-rich Claude Code statusline with flexible multi-line layouts, real-time cost tracking, MCP status and configurable themes.
+- [claude-statusbar (claude-code-usage-bar)](https://github.com/leeguooooo/claude-code-usage-bar) ⭐ 399 — Lightweight statusline showing 5-hour and 7-day rate-limit usage with reset countdowns, context window, prompt-cache expiry and session cost.
 - [Status line docs (official)](https://code.claude.com/docs/en/statusline) 📘 — Official guide to configuring Claude Code's custom status line via settings.json and scripts that receive session JSON on stdin.
 
 <a id="gui-clients"></a>
@@ -386,16 +386,16 @@ _Everything around the CLI: usage tracking, statuslines, GUIs, editor integratio
 
 <sub>Desktop apps, web UIs and phone clients that drive Claude Code.</sub>
 
-- 🏆 **[AionUi](https://github.com/iOfficeAI/AionUi)** 🇨🇳 ⭐ 34.9k — Open-source cross-platform cowork desktop app that provides a GUI for Claude Code, Codex, OpenCode and 20+ other CLI agents.
-- 🏆 **[Happy](https://github.com/slopus/happy)** ⭐ 25.1k — Open-source mobile and desktop client to run and control Claude Code and Codex sessions remotely, with end-to-end encryption, push notifications and voice.
+- 🏆 **[AionUi](https://github.com/iOfficeAI/AionUi)** 🇨🇳 ⭐ 35k — Open-source cross-platform cowork desktop app that provides a GUI for Claude Code, Codex, OpenCode and 20+ other CLI agents.
+- 🏆 **[Happy](https://github.com/slopus/happy)** ⭐ 25.2k — Open-source mobile and desktop client to run and control Claude Code and Codex sessions remotely, with end-to-end encryption, push notifications and voice.
 - 🏆 **[opcode](https://github.com/winfunc/opcode)** ⭐ 22.5k — Desktop GUI and toolkit for Claude Code (formerly Claudia): manage sessions, create custom agents, track usage and configure MCP servers.
-- 🏆 **[CloudCLI (Claude Code UI)](https://github.com/siteboon/claudecodeui)** ⭐ 15k — Web and mobile PWA for driving Claude Code, Codex, Cursor CLI and OpenCode remotely, with file explorer, git, shell and session management.
+- 🏆 **[CloudCLI (Claude Code UI)](https://github.com/siteboon/claudecodeui)** ⭐ 15.1k — Web and mobile PWA for driving Claude Code, Codex, Cursor CLI and OpenCode remotely, with file explorer, git, shell and session management.
 - 🏆 **[Claudable](https://github.com/anymorph-ai/Claudable)** ⭐ 4.1k — Open-source, Lovable-style web app builder that uses local CLI agents like Claude Code and Codex to generate and preview apps.
-- [cmux](https://github.com/manaflow-ai/cmux) ⭐ 29.2k — Open-source Ghostty-based macOS terminal with vertical tabs and notifications, built for running AI coding agents like Claude Code.
-- [CodePilot](https://github.com/op7418/CodePilot) 🇨🇳 ⭐ 6.5k — Multi-model AI agent desktop client (Electron + Next.js) with MCP and skills support and phone remote control, by AI blogger Guizang.
+- [cmux](https://github.com/manaflow-ai/cmux) ⭐ 29.3k — Open-source Ghostty-based macOS terminal with vertical tabs and notifications, built for running AI coding agents like Claude Code.
+- [CodePilot](https://github.com/op7418/CodePilot) 🇨🇳 ⭐ 6.6k — Multi-model AI agent desktop client (Electron + Next.js) with MCP and skills support and phone remote control, by AI blogger Guizang.
 - [VibeTunnel](https://github.com/amantus-ai/vibetunnel) ⭐ 4.7k — Turns any browser into your terminal so you can monitor and command Claude Code and other agents from anywhere, including your phone.
 - [Vibe Notch (formerly Claude Island)](https://github.com/farouqaldori/vibe-notch) ⭐ 2.5k — macOS notch app showing Dynamic Island-style Claude Code session status and letting you approve or deny tool permissions from an overlay.
-- [claude-code-viewer](https://github.com/d-kimuson/claude-code-viewer) 🇯🇵 ⭐ 1.3k — Full-featured web client for browsing and interacting with Claude Code projects and sessions.
+- [claude-code-viewer](https://github.com/d-kimuson/claude-code-viewer) 🇯🇵 ⭐ 1.3k 🗄️ archived — Full-featured web client for browsing and interacting with Claude Code projects and sessions.
 
 <a id="ide"></a>
 ### IDE & Editor Integrations
@@ -404,13 +404,13 @@ _Everything around the CLI: usage tracking, statuslines, GUIs, editor integratio
 
 - 🏆 **[claudecode.nvim](https://github.com/coder/claudecode.nvim)** ⭐ 3.2k — Pure-Lua Neovim plugin implementing Claude Code's IDE protocol, giving Neovim the same diff, selection and context integration as the VS Code extension.
 - 🏆 **[claude-agent-acp (Zed adapter)](https://github.com/agentclientprotocol/claude-agent-acp)** ⭐ 2.9k — Agent Client Protocol adapter that runs Claude Code via the Claude Agent SDK inside Zed and other ACP-compatible editors.
-- [Claudian](https://github.com/YishenTu/claudian) ⭐ 16.3k — Obsidian plugin that embeds Claude Code (and Codex) as an AI collaborator inside your vault, able to read and edit notes.
-- [jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) 🇨🇳 ⭐ 8k — Community JetBrains IDE plugin that provides a graphical chat interface for Claude Code and Codex instead of the terminal.
+- [Claudian](https://github.com/YishenTu/claudian) ⭐ 16.4k — Obsidian plugin that embeds Claude Code (and Codex) as an AI collaborator inside your vault, able to read and edit notes.
+- [jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) 🇨🇳 ⭐ 8.1k — Community JetBrains IDE plugin that provides a graphical chat interface for Claude Code and Codex instead of the terminal.
 - [agent-shell](https://github.com/xenodium/agent-shell) ⭐ 2.2k — Native Emacs buffer interface for ACP agents including Claude Code, Codex and Gemini CLI, with familiar bindings and no terminal emulation.
 - [claude-code.nvim](https://github.com/greggh/claude-code.nvim) ⭐ 2.1k — Neovim plugin that runs Claude Code in a terminal buffer with quick toggles, automatic file reload on changes and git-root awareness.
 - [claude-code-ide.el](https://github.com/manzaltu/claude-code-ide.el) ⭐ 1.7k — Emacs IDE integration for Claude Code over MCP, exposing diagnostics, ediff-based diff review and project context to Claude.
 - [Claude Code Chat (VS Code)](https://github.com/andrepimenta/claude-code-chat) ⭐ 1.1k — VS Code extension providing a polished chat interface for Claude Code, with conversation history, checkpoints and MCP server management.
-- [claude-code.el](https://github.com/stevemolitor/claude-code.el) ⭐ 746 — Emacs integration that runs Claude Code in a terminal buffer (eat or vterm) with commands for sending regions, files and errors.
+- [claude-code.el](https://github.com/stevemolitor/claude-code.el) ⭐ 747 — Emacs integration that runs Claude Code in a terminal buffer (eat or vterm) with commands for sending regions, files and errors.
 - [Claude Code for VS Code (official)](https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code) 🌐 — Anthropic's official VS Code extension with a native Claude Code panel, inline diffs, plan review and @-mentions; also installable in VS Code forks.
 - [Claude Code JetBrains plugin (official)](https://plugins.jetbrains.com/plugin/27310-claude-code-beta-) 🌐 — Official Claude Code plugin for IntelliJ IDEA, PyCharm, WebStorm, GoLand and other JetBrains IDEs, with IDE diff viewing and selection context sharing.
 - [Xcode 26.3 + Claude Agent SDK](https://www.anthropic.com/news/apple-xcode-claude-agent-sdk) 📝 — Anthropic announcement: Xcode 26.3 natively integrates the Claude Agent SDK, bringing Claude Code-style agentic coding to Xcode and exposing Xcode via MCP.
@@ -420,8 +420,8 @@ _Everything around the CLI: usage tracking, statuslines, GUIs, editor integratio
 
 <sub>Point Claude Code at other backends or switch between providers and configs.</sub>
 
-- 🏆 **[CC Switch](https://github.com/farion1231/cc-switch)** 🇨🇳 ⭐ 161k — Cross-platform desktop app for switching API providers and managing configs, MCP servers and skills for Claude Code, Codex, OpenCode and other CLI agents.
-- 🏆 **[Claude Code Router](https://github.com/musistudio/claude-code-router)** 🇨🇳 ⭐ 38.6k — Routes Claude Code requests to other models and providers (DeepSeek, Gemini, OpenRouter, Ollama, etc.) with per-task routing rules and request transformers.
+- 🏆 **[CC Switch](https://github.com/farion1231/cc-switch)** 🇨🇳 ⭐ 163k — Cross-platform desktop app for switching API providers and managing configs, MCP servers and skills for Claude Code, Codex, OpenCode and other CLI agents.
+- 🏆 **[Claude Code Router](https://github.com/musistudio/claude-code-router)** 🇨🇳 ⭐ 38.7k — Routes Claude Code requests to other models and providers (DeepSeek, Gemini, OpenRouter, Ollama, etc.) with per-task routing rules and request transformers.
 - [ZCF (Zero-Config Code Flow)](https://github.com/UfoMiao/zcf) 🇨🇳 ⭐ 6.1k — Zero-config CLI that sets up Claude Code and Codex in one command, including API providers, workflows, output styles, MCP services and statusline.
 - [claude-code-proxy (1rgs)](https://github.com/1rgs/claude-code-proxy) ⭐ 3.8k — Proxy that lets Claude Code run on OpenAI or Gemini models by translating Anthropic API requests through LiteLLM.
 - [Claude Code Local](https://github.com/nicedreamzapp/claude-code-local) ⭐ 3.7k — Runs Claude Code fully on-device on Apple Silicon via an MLX-native Anthropic-API server serving local Qwen, Gemma and Llama models.
@@ -438,13 +438,13 @@ _Everything around the CLI: usage tracking, statuslines, GUIs, editor integratio
 
 <sub>Isolated environments for running agents safely.</sub>
 
-- 🏆 **[Container Use](https://github.com/dagger/container-use)** ⭐ 4.1k — Dagger's tool that gives each coding agent its own containerized environment and git branch, so multiple agents can work safely in parallel.
-- [nono](https://github.com/nolabs-ai/nono) ⭐ 5.3k — Kernel-enforced agent sandbox (Landlock on Linux, Seatbelt on macOS) providing zero-trust, low-overhead isolation for coding agents like Claude Code.
+- 🏆 **[Container Use](https://github.com/dagger/container-use)** ⭐ 4.1k 🗄️ archived — Dagger's tool that gives each coding agent its own containerized environment and git branch, so multiple agents can work safely in parallel.
+- [nono](https://github.com/nolabs-ai/nono) ⭐ 5.5k — Kernel-enforced agent sandbox (Landlock on Linux, Seatbelt on macOS) providing zero-trust, low-overhead isolation for coding agents like Claude Code.
 - [Agent Safehouse](https://github.com/eugene1g/agent-safehouse) ⭐ 2.2k — macOS sandbox-exec wrapper that confines local AI agents like Claude Code so they can read and write only what they need.
 - [VibeKit](https://github.com/superagent-ai/vibekit) ⭐ 1.9k — Runs Claude Code, Codex, Gemini or any coding agent in clean, isolated sandboxes with sensitive-data redaction and observability.
 - [ClaudeBox](https://github.com/RchGrav/claudebox) ⭐ 1.2k — Docker-based Claude Code development environment with per-project isolation, prebuilt language profiles and network firewall controls.
-- [Trail of Bits claude-code-devcontainer](https://github.com/trailofbits/claude-code-devcontainer) ⭐ 979 🗄️ archived — Trail of Bits' sandboxed devcontainer for running Claude Code safely in bypass-permissions mode, built for security audits and untrusted code.
-- [Code on Incus (coi)](https://github.com/coipond/coi) ⭐ 816 — Gives each AI coding agent its own isolated Incus machine with root, Docker and systemd, plus active threat detection.
+- [Trail of Bits claude-code-devcontainer](https://github.com/trailofbits/claude-code-devcontainer) ⭐ 978 🗄️ archived — Trail of Bits' sandboxed devcontainer for running Claude Code safely in bypass-permissions mode, built for security audits and untrusted code.
+- [Code on Incus (coi)](https://github.com/coipond/coi) ⭐ 822 — Gives each AI coding agent its own isolated Incus machine with root, Docker and systemd, plus active threat detection.
 - [Docker Sandboxes](https://docs.docker.com/ai/sandboxes) 📘 — Docker's microVM-based sandboxes for running coding agents like Claude Code autonomously with isolated filesystems and network policies.
 - [Development containers (official)](https://code.claude.com/docs/en/devcontainer) 📘 — Official reference devcontainer with an allowlisting firewall for running Claude Code in isolation, including unattended --dangerously-skip-permissions use.
 
@@ -453,9 +453,9 @@ _Everything around the CLI: usage tracking, statuslines, GUIs, editor integratio
 
 <sub>Claude in pull requests, issues and pipelines.</sub>
 
-- [Cyrus](https://github.com/cyrusagents/cyrus) ⭐ 935 — Self-hostable Claude Code background agent that picks up issues from Linear, Slack, GitHub and GitLab, works in isolation and opens PRs.
-- [Claude Hub](https://github.com/claude-did-this/claude-hub) ⭐ 488 🗄️ archived — Webhook service connecting Claude Code to GitHub repositories so @mentions in issues and pull requests trigger AI-powered code assistance.
-- [Claude Code Gitea Action](https://github.com/markwylde/claude-code-gitea-action) ⭐ 171 — Gitea port of claude-code-action, enabling @claude-driven reviews and code changes in self-hosted Gitea repositories.
+- [Cyrus](https://github.com/cyrusagents/cyrus) ⭐ 939 — Self-hostable Claude Code background agent that picks up issues from Linear, Slack, GitHub and GitLab, works in isolation and opens PRs.
+- [Claude Hub](https://github.com/claude-did-this/claude-hub) ⭐ 487 🗄️ archived — Webhook service connecting Claude Code to GitHub repositories so @mentions in issues and pull requests trigger AI-powered code assistance.
+- [Claude Code Gitea Action](https://github.com/markwylde/claude-code-gitea-action) ⭐ 172 — Gitea port of claude-code-action, enabling @claude-driven reviews and code changes in self-hosted Gitea repositories.
 - [Claude Code Review (managed)](https://code.claude.com/docs/en/code-review) 📘 — Anthropic-managed multi-agent pull request review for GitHub on Team and Enterprise plans, posting verified, severity-ranked inline findings.
 - [Claude Code GitHub Actions docs](https://code.claude.com/docs/en/github-actions) 📘 — Official guide to setting up Claude Code GitHub Actions and the Claude GitHub App, with workflow examples and Bedrock/Vertex authentication.
 - [Claude Code GitLab CI/CD docs](https://code.claude.com/docs/en/gitlab-ci-cd) 📘 — Official guide to running Claude Code in GitLab CI/CD pipelines for creating merge requests, reviewing changes and handling @claude-triggered tasks.
@@ -466,16 +466,16 @@ _Everything around the CLI: usage tracking, statuslines, GUIs, editor integratio
 <sub>Inspect, search, export and trace what your agents did.</sub>
 
 - 🏆 **[claude-trace](https://github.com/badlogic/lemmy/tree/main/apps/claude-trace)** — Records every API request Claude Code makes, including system prompts and tool definitions, into a self-contained interactive HTML report.
-- [Clawd on Desk](https://github.com/rullerzhou-afk/clawd-on-desk) ⭐ 6.9k — Pixel desktop pet that reacts in real time to Claude Code, Codex and Cursor sessions, showing whether agents are thinking, working or idle.
+- [Clawd on Desk](https://github.com/rullerzhou-afk/clawd-on-desk) ⭐ 7k — Pixel desktop pet that reacts in real time to Claude Code, Codex and Cursor sessions, showing whether agents are thinking, working or idle.
 - [claude-devtools](https://github.com/matt1398/claude-devtools) ⭐ 4.1k — DevTools-style viewer for Claude Code session logs: tool calls, token usage, subagents, thinking and context-window consumption.
 - [claude-tap](https://github.com/liaohch3/claude-tap) ⭐ 3.4k — Intercepts and inspects API traffic from Claude Code, Codex CLI, Gemini CLI and other coding agents for debugging and analysis.
 - [Claude Code History Viewer](https://github.com/jhlee0409/claude-code-history-viewer) ⭐ 2.4k — Desktop app and web server to browse, search and analyze conversation history from Claude Code, Codex and other AI coding assistants.
-- [claude-code-transcripts](https://github.com/simonw/claude-code-transcripts) ⭐ 1.7k — Simon Willison's tool for converting Claude Code sessions into detailed HTML pages and publishing them as shareable Gists.
+- [claude-code-transcripts](https://github.com/simonw/claude-code-transcripts) ⭐ 1.8k — Simon Willison's tool for converting Claude Code sessions into detailed HTML pages and publishing them as shareable Gists.
 - [Claude Code Hooks Multi-Agent Observability](https://github.com/disler/claude-code-hooks-multi-agent-observability) ⭐ 1.6k — Real-time dashboard capturing Claude Code hook events across concurrent agents, tracing tool calls and lifecycle events via a Bun server and Vue UI.
 - [SpecStory](https://github.com/specstoryai/getspecstory) ⭐ 1.4k — Local-first extensions and CLI that save Claude Code and other AI assistant chat histories as searchable Markdown in your project.
 - [claude-code-log](https://github.com/daaain/claude-code-log) ⭐ 1.3k — Python CLI converting Claude Code transcript JSONL files into readable HTML or Markdown, with project hierarchies, date filters and token stats.
 - [Claude Code Agent Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) ⭐ 1.3k — Self-hosted real-time dashboard monitoring Claude Code and Codex agent activity via hooks: live sessions, subagent trees and tool-call timelines.
-- [Claude Code OTel stack](https://github.com/ColeMurray/claude-code-otel) ⭐ 529 — Docker Compose stack collecting Claude Code OpenTelemetry metrics and logs into Prometheus, Loki and Grafana dashboards for usage and cost.
+- [Claude Code OTel stack](https://github.com/ColeMurray/claude-code-otel) ⭐ 530 — Docker Compose stack collecting Claude Code OpenTelemetry metrics and logs into Prometheus, Loki and Grafana dashboards for usage and cost.
 - [Monitoring with OpenTelemetry (official)](https://code.claude.com/docs/en/monitoring-usage) 📘 — Official guide to exporting Claude Code metrics and events via OpenTelemetry for usage, cost and tool-activity monitoring.
 
 <div align="right"><a href="#top">↑ back to top</a></div>
@@ -494,39 +494,39 @@ _The open protocol Claude uses to talk to tools and data. Popular servers, SDKs 
 
 **🧑‍💻 Developer tools & code**
 
-- 🏆 **[MCP Reference Servers](https://github.com/modelcontextprotocol/servers)** ⭐ 92.9k — Official reference MCP servers (Everything, Fetch, Filesystem, Git, Memory, Sequential Thinking, Time) plus a large index of third-party servers.
-- 🏆 **[GitHub MCP Server](https://github.com/github/github-mcp-server)** ⭐ 35.3k — GitHub's official MCP server for repos, issues, pull requests, Actions and code security; runs locally or as a hosted remote server.
-- [XcodeBuildMCP (MobileBuildMCP)](https://github.com/getsentry/MobileBuildMCP) ⭐ 6.6k — MCP server and CLI that lets agents build, run, test and debug iOS and macOS projects with Xcode and simulators.
+- 🏆 **[MCP Reference Servers](https://github.com/modelcontextprotocol/servers)** ⭐ 93.1k — Official reference MCP servers (Everything, Fetch, Filesystem, Git, Memory, Sequential Thinking, Time) plus a large index of third-party servers.
+- 🏆 **[GitHub MCP Server](https://github.com/github/github-mcp-server)** ⭐ 35.4k — GitHub's official MCP server for repos, issues, pull requests, Actions and code security; runs locally or as a hosted remote server.
+- [XcodeBuildMCP (MobileBuildMCP)](https://github.com/getsentry/MobileBuildMCP) ⭐ 6.7k — MCP server and CLI that lets agents build, run, test and debug iOS and macOS projects with Xcode and simulators.
 - [Atlassian MCP Server (Rovo MCP)](https://github.com/atlassian/atlassian-mcp-server) ⭐ 1.2k — Official remote MCP server connecting Jira, Confluence, Jira Service Management, Bitbucket, Compass and Loom to Claude.
-- [Sentry MCP](https://github.com/getsentry/toolkit) ⭐ 992 — Sentry's official MCP server (hosted at mcp.sentry.dev) for investigating production errors, issues, traces and root causes from your agent.
+- [Sentry MCP](https://github.com/getsentry/toolkit) ⭐ 1k — Sentry's official MCP server (hosted at mcp.sentry.dev) for investigating production errors, issues, traces and root causes from your agent.
 - [GitLab MCP Server](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server) 📘 — GitLab's built-in MCP server (beta) letting Claude and other AI tools access projects, issues, merge requests and pipelines.
 - [Linear MCP Server](https://linear.app/docs/mcp) 📘 — Linear's official hosted remote MCP server with OAuth for finding, creating and updating issues, projects and comments.
 
 **🌐 Browser automation**
 
-- 🏆 **[Browser Use](https://github.com/browser-use/browser-use)** ⭐ 123k — Open-source Python library for AI browser agents that can also run as an MCP server for Claude Desktop and Claude Code.
-- 🏆 **[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp)** ⭐ 63.6k — Official Chrome DevTools MCP server letting coding agents control and inspect live Chrome: performance traces, network, console, screenshots.
-- 🏆 **[Playwright MCP](https://github.com/microsoft/playwright-mcp)** ⭐ 41k — Microsoft's official browser automation MCP server using Playwright accessibility snapshots instead of screenshots for fast, deterministic control.
+- 🏆 **[Browser Use](https://github.com/browser-use/browser-use)** ⭐ 124k — Open-source Python library for AI browser agents that can also run as an MCP server for Claude Desktop and Claude Code.
+- 🏆 **[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp)** ⭐ 64k — Official Chrome DevTools MCP server letting coding agents control and inspect live Chrome: performance traces, network, console, screenshots.
+- 🏆 **[Playwright MCP](https://github.com/microsoft/playwright-mcp)** ⭐ 41.3k — Microsoft's official browser automation MCP server using Playwright accessibility snapshots instead of screenshots for fast, deterministic control.
 - [Chrome MCP Server (mcp-chrome)](https://github.com/hangwin/mcp-chrome) 🇨🇳 ⭐ 12.6k — Chrome extension that exposes your everyday browser, with logins and settings, as an MCP server for automation and semantic tab search.
 
 **🔍 Docs, search & web**
 
-- 🏆 **[Context7](https://github.com/upstash/context7)** ⭐ 66.4k — Upstash's MCP server and platform that feeds up-to-date, version-specific library documentation and code examples into the agent's context.
+- 🏆 **[Context7](https://github.com/upstash/context7)** ⭐ 66.8k — Upstash's MCP server and platform that feeds up-to-date, version-specific library documentation and code examples into the agent's context.
 - [GitMCP](https://github.com/idosal/git-mcp) ⭐ 8.6k — Free, open-source remote MCP server (gitmcp.io) that turns any GitHub project into a documentation source to curb code hallucinations.
 - [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) ⭐ 8.1k — Official Firecrawl MCP server adding web scraping, crawling, search and structured extraction to Claude and other clients.
-- [Exa MCP Server](https://github.com/exa-labs/exa-mcp-server) ⭐ 5.3k — Official Exa MCP server for AI-native web search, code search and page crawling; available locally or hosted.
-- [arXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server) ⭐ 3.3k — Local MCP server for literature work: search arXiv, download papers, read LaTeX sections, export BibTeX and watch topics.
+- [Exa MCP Server](https://github.com/exa-labs/exa-mcp-server) ⭐ 5.4k — Official Exa MCP server for AI-native web search, code search and page crawling; available locally or hosted.
+- [arXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server) ⭐ 3.4k — Local MCP server for literature work: search arXiv, download papers, read LaTeX sections, export BibTeX and watch topics.
 - [Tavily MCP](https://github.com/tavily-ai/tavily-mcp) ⭐ 2.5k — Official Tavily MCP server offering real-time web search, content extraction, site mapping and crawling for agents.
-- [Brave Search MCP Server](https://github.com/brave/brave-search-mcp-server) ⭐ 1.6k — Brave's official MCP server for web, local, image, video and news search via the Brave Search API.
+- [Brave Search MCP Server](https://github.com/brave/brave-search-mcp-server) ⭐ 1.7k — Brave's official MCP server for web, local, image, video and news search via the Brave Search API.
 
 **🗄️ Databases & data**
 
-- [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) ⭐ 17.2k — Google's open-source MCP server for databases: BigQuery, AlloyDB, Cloud SQL, Spanner, Postgres, MySQL and more, with pooling and auth.
-- [DBHub](https://github.com/bytebase/dbhub) ⭐ 4.1k — Token-efficient universal database MCP server by Bytebase for Postgres, MySQL, SQL Server, MariaDB, Oracle and SQLite.
-- [Postgres MCP Pro](https://github.com/crystaldba/postgres-mcp) ⭐ 3.5k — Postgres MCP server with configurable read/write access plus index tuning, explain plans and database health analysis.
+- [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) ⭐ 17.3k — Google's open-source MCP server for databases: BigQuery, AlloyDB, Cloud SQL, Spanner, Postgres, MySQL and more, with pooling and auth.
+- [DBHub](https://github.com/bytebase/dbhub) ⭐ 4.2k — Token-efficient universal database MCP server by Bytebase for Postgres, MySQL, SQL Server, MariaDB, Oracle and SQLite.
+- [Postgres MCP Pro](https://github.com/crystaldba/postgres-mcp) ⭐ 3.6k — Postgres MCP server with configurable read/write access plus index tuning, explain plans and database health analysis.
 - [Supabase MCP](https://github.com/supabase/mcp) ⭐ 3.1k — Official Supabase MCP server to manage projects, design schemas, run SQL and migrations, and deploy edge functions from Claude.
 - [EdgarTools](https://github.com/dgunning/edgartools) ⭐ 3k — Python library for SEC EDGAR filings (10-K, 8-K, XBRL financials, 13F) with a built-in MCP server for Claude.
-- [Neon MCP Server](https://github.com/neondatabase/mcp-server-neon) ⭐ 672 — Official Neon MCP server for managing serverless Postgres projects, branches, queries and safe migrations in natural language.
+- [Neon MCP Server](https://github.com/neondatabase/mcp-server-neon) ⭐ 675 — Official Neon MCP server for managing serverless Postgres projects, branches, queries and safe migrations in natural language.
 
 **☁️ Cloud & infrastructure**
 
@@ -539,12 +539,12 @@ _The open protocol Claude uses to talk to tools and data. Popular servers, SDKs 
 
 **🎨 Design, 3D & creative**
 
-- 🏆 **[Blender MCP](https://github.com/ahujasid/mcp-for-blender)** ⭐ 39k — Connects Claude to Blender via an add-on so it can create, modify and inspect 3D scenes, materials and assets by prompt.
+- 🏆 **[Blender MCP](https://github.com/ahujasid/mcp-for-blender)** ⭐ 40.4k — Connects Claude to Blender via an add-on so it can create, modify and inspect 3D scenes, materials and assets by prompt.
 - 🏆 **[Figma MCP Server](https://developers.figma.com/docs/figma-mcp-server)** 📘 — Figma's official remote and desktop MCP server bringing design context, variables, components and Code Connect into coding agents.
 - [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) ⭐ 37.6k — Draw and edit draw.io diagrams by chatting with AI; ships as web app, desktop app and MCP server for Claude Code.
-- [MCP for Unity](https://github.com/CoplayDev/unity-mcp) ⭐ 16.7k — Bridge between AI assistants and the Unity Editor to manage assets, control scenes, edit scripts and automate game dev tasks.
-- [Framelink Figma MCP (Figma-Context-MCP)](https://github.com/GLips/Figma-Context-MCP) ⭐ 16.4k — Community MCP server that simplifies Figma API layout data so coding agents can implement designs accurately in one shot.
-- [Godot MCP](https://github.com/Coding-Solo/godot-mcp) ⭐ 7.1k — MCP server for the Godot engine: launch the editor, run projects, capture debug output and manipulate scenes.
+- [MCP for Unity](https://github.com/CoplayDev/unity-mcp) ⭐ 16.9k — Bridge between AI assistants and the Unity Editor to manage assets, control scenes, edit scripts and automate game dev tasks.
+- [Framelink Figma MCP (Figma-Context-MCP)](https://github.com/GLips/Figma-Context-MCP) ⭐ 16.5k — Community MCP server that simplifies Figma API layout data so coding agents can implement designs accurately in one shot.
+- [Godot MCP](https://github.com/Coding-Solo/godot-mcp) ⭐ 7.2k — MCP server for the Godot engine: launch the editor, run projects, capture debug output and manipulate scenes.
 - [draw.io MCP Server](https://github.com/jgraph/drawio-mcp) ⭐ 6k — Official draw.io MCP server from JGraph for creating and opening diagrams in the draw.io editor, including a hosted MCP App.
 - [Excalidraw MCP App](https://github.com/excalidraw/excalidraw-mcp) ⭐ 5.8k — Official Excalidraw MCP App that streams editable hand-drawn diagrams directly inside Claude and other MCP Apps hosts.
 - [Ableton MCP](https://github.com/ahujasid/ableton-mcp) ⭐ 3.6k — Lets Claude control Ableton Live to create tracks, load instruments, arrange clips and compose music.
@@ -552,17 +552,17 @@ _The open protocol Claude uses to talk to tools and data. Popular servers, SDKs 
 **🗂️ Productivity & knowledge**
 
 - [n8n-MCP](https://github.com/czlonkowski/n8n-mcp) ⭐ 23.4k — MCP server giving Claude deep knowledge of n8n nodes and APIs so it can design, validate and deploy n8n workflows.
-- [Notion MCP Server](https://github.com/makenotion/notion-mcp-server) ⭐ 4.7k — Notion's official MCP server for searching, reading and editing pages and databases; hosted remote version recommended.
+- [Notion MCP Server](https://github.com/makenotion/notion-mcp-server) ⭐ 4.8k — Notion's official MCP server for searching, reading and editing pages and databases; hosted remote version recommended.
 - [MCP Obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) ⭐ 4.6k — MCP server that reads, searches and edits notes in an Obsidian vault through the Local REST API community plugin.
 - [Slack MCP Server](https://docs.slack.dev/ai/slack-mcp-server) 📘 — Slack's official hosted MCP server with OAuth for searching conversations, reading channels, sending messages and working with canvases.
 - [Google Workspace MCP Servers](https://developers.google.com/workspace/guides/configure-mcp-servers) 📘 — Google's official remote MCP servers for Gmail, Drive, Calendar and Chat that respect each user's existing access controls.
 
 **🖥️ Desktop & OS control**
 
-- [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) ⭐ 12.9k — Lightweight computer-use MCP server for Windows: launch apps, read UI trees, click, type and automate the desktop.
-- [Mobile MCP](https://github.com/mobile-next/mobile-mcp) ⭐ 11.3k — Platform-agnostic MCP server for automating iOS and Android apps on emulators, simulators and real devices.
-- [Desktop Commander MCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ⭐ 10.6k — Gives Claude terminal control, process management, file system search and diff-based file editing on your local machine.
-- [Peekaboo](https://github.com/openclaw/Peekaboo) ⭐ 5.6k — macOS CLI and optional MCP server that lets agents capture screenshots, analyze them and automate GUI interactions.
+- [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) ⭐ 13.1k — Lightweight computer-use MCP server for Windows: launch apps, read UI trees, click, type and automate the desktop.
+- [Mobile MCP](https://github.com/mobile-next/mobile-mcp) ⭐ 11.5k — Platform-agnostic MCP server for automating iOS and Android apps on emulators, simulators and real devices.
+- [Desktop Commander MCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) ⭐ 10.7k — Gives Claude terminal control, process management, file system search and diff-based file editing on your local machine.
+- [Peekaboo](https://github.com/openclaw/Peekaboo) ⭐ 5.7k — macOS CLI and optional MCP server that lets agents capture screenshots, analyze them and automate GUI interactions.
 
 **🧠 Memory**
 
@@ -576,7 +576,7 @@ _The open protocol Claude uses to talk to tools and data. Popular servers, SDKs 
 
 **✨ Other**
 
-- [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) 🇨🇳 ⭐ 17.7k — MCP server for Xiaohongshu (RedNote): log in, search, browse, comment and publish image or video notes from an agent.
+- [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) 🇨🇳 ⭐ 17.8k — MCP server for Xiaohongshu (RedNote): log in, search, browse, comment and publish image or video notes from an agent.
 - [IDA Pro MCP](https://github.com/mrexodia/ida-pro-mcp) ⭐ 13.8k — AI reverse-engineering assistant bridging IDA Pro with LLMs over MCP for decompilation, renaming and binary analysis.
 - [mcp-feedback-enhanced](https://github.com/Minidoracat/mcp-feedback-enhanced) 🇨🇳 ⭐ 3.7k — Interactive human-in-the-loop feedback MCP server with Web UI and desktop app, letting you review and steer AI coding mid-task.
 
@@ -585,7 +585,7 @@ _The open protocol Claude uses to talk to tools and data. Popular servers, SDKs 
 
 <sub>Build, test, proxy and secure your own servers.</sub>
 
-- 🏆 **[FastMCP](https://github.com/PrefectHQ/fastmcp)** ⭐ 29k — The fast, Pythonic framework for building MCP servers, clients and apps, with auth, proxying, composition and deployment tooling.
+- 🏆 **[FastMCP](https://github.com/PrefectHQ/fastmcp)** ⭐ 29.1k — The fast, Pythonic framework for building MCP servers, clients and apps, with auth, proxying, composition and deployment tooling.
 - [MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) 🎓 ⭐ 17.9k — Microsoft's open-source MCP curriculum with hands-on lessons and examples in Python, TypeScript, Java, C#, Rust and more.
 - [FastAPI-MCP](https://github.com/tadata-org/fastapi_mcp) ⭐ 12k — Expose existing FastAPI endpoints as MCP tools with minimal configuration and built-in authentication.
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) ⭐ 11.5k — Official visual testing and debugging tool for MCP servers; run with npx @modelcontextprotocol/inspector.
@@ -594,9 +594,9 @@ _The open protocol Claude uses to talk to tools and data. Popular servers, SDKs 
 - [MCP Go SDK](https://github.com/modelcontextprotocol/go-sdk) ⭐ 5.5k — Official Tier 1 Go SDK for MCP servers and clients, maintained in collaboration with Google.
 - [ContextForge MCP Gateway](https://github.com/IBM/mcp-context-forge) ⭐ 5k — IBM's open-source gateway, registry and proxy federating MCP servers, A2A agents and REST/gRPC APIs with governance and observability.
 - [MCP C# SDK](https://github.com/modelcontextprotocol/csharp-sdk) ⭐ 4.7k — Official Tier 1 C#/.NET SDK for MCP servers and clients, maintained in collaboration with Microsoft.
-- [MCP Rust SDK](https://github.com/modelcontextprotocol/rust-sdk) ⭐ 4.2k — Official Tier 1 Rust SDK (rmcp) for building MCP servers and clients on Tokio.
-- [Snyk Agent Scan (formerly mcp-scan)](https://github.com/snyk/agent-scan) ⭐ 3.3k — Security scanner for MCP servers, agent configs and skills detecting tool poisoning, prompt injection and rug-pull attacks.
-- [MCP Apps (ext-apps)](https://github.com/modelcontextprotocol/ext-apps) ⭐ 3.2k — Official spec and SDK for MCP Apps, the extension letting MCP servers render interactive UIs inside Claude, ChatGPT and other hosts.
+- [MCP Rust SDK](https://github.com/modelcontextprotocol/rust-sdk) ⭐ 4.3k — Official Tier 1 Rust SDK (rmcp) for building MCP servers and clients on Tokio.
+- [Snyk Agent Scan (formerly mcp-scan)](https://github.com/snyk/agent-scan) ⭐ 3.4k — Security scanner for MCP servers, agent configs and skills detecting tool poisoning, prompt injection and rug-pull attacks.
+- [MCP Apps (ext-apps)](https://github.com/modelcontextprotocol/ext-apps) ⭐ 3.3k — Official spec and SDK for MCP Apps, the extension letting MCP servers render interactive UIs inside Claude, ChatGPT and other hosts.
 - [MCPB (MCP Bundles)](https://github.com/modelcontextprotocol/mcpb) ⭐ 2.2k — Packaging format and CLI for one-click installable local MCP servers in Claude Desktop and other apps (formerly Desktop Extensions/DXT).
 - [Official MCP SDKs (Java, Kotlin, Swift, Ruby, PHP...)](https://modelcontextprotocol.io/docs/sdk) 📘 — Index of all official MCP SDKs and their tiers, including Ruby (Tier 1), Java (Tier 2), Swift, PHP and Kotlin.
 - [Docker MCP Catalog & Toolkit](https://docs.docker.com/ai/mcp-catalog-and-toolkit) 📘 — Docker's catalog of containerized MCP servers plus Toolkit and open-source MCP Gateway for securely running and connecting them to Claude.
@@ -606,7 +606,7 @@ _The open protocol Claude uses to talk to tools and data. Popular servers, SDKs 
 
 <sub>Find thousands more servers.</sub>
 
-- 🏆 **[Awesome MCP Servers (punkpeye)](https://github.com/punkpeye/awesome-mcp-servers)** ⭐ 99.2k — Curated list of MCP servers, organized by category with language and deployment badges.
+- 🏆 **[Awesome MCP Servers (punkpeye)](https://github.com/punkpeye/awesome-mcp-servers)** ⭐ 99.4k — Curated list of MCP servers, organized by category with language and deployment badges.
 - 🏆 **[Official MCP Registry](https://registry.modelcontextprotocol.io)** 🌐 — The official, open MCP server registry with namespace-verified server.json metadata and an API that downstream registries build on.
 - 🏆 **[Claude Connectors Directory](https://claude.com/connectors)** 🌐 — Anthropic's directory of Anthropic-reviewed remote MCP connectors and plugins installable across Claude, Claude Desktop and Claude Code.
 - [Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH) 🇨🇳 ⭐ 7.9k — Chinese-language curated collection of MCP resources, guides, servers and clients, including Claude MCP setup tips.
@@ -633,9 +633,9 @@ _Agents, apps and libraries built on the Claude API and the Claude Agent SDK, pl
 <sub>Open-source agents, templates and products built on the Claude Agent SDK.</sub>
 
 - 🏆 **[Craft Agents](https://github.com/craft-ai-agents/craft-agents-oss)** ⭐ 7.4k — Open-source desktop app and headless server from Craft for multitasking with AI agents, built on the Claude Agent SDK alongside the Pi SDK.
-- [OpenClaw](https://github.com/openclaw/openclaw) ⭐ 396k — Self-hosted personal AI assistant you control from chat apps; started as 'Clawdbot' built around Claude, now multi-model.
-- [Shannon](https://github.com/KeygraphHQ/shannon) ⭐ 54k — Autonomous AI pentester for web apps and APIs: analyzes source code, then runs real exploits to prove vulnerabilities; Anthropic is a built-in provider.
-- [ArcReel](https://github.com/ArcReel/ArcReel) 🇨🇳 ⭐ 7.6k — Self-hosted, agent-driven video workspace turning novels and scripts into characters, storyboards and short videos, with cross-shot consistency and cost tracking.
+- [OpenClaw](https://github.com/openclaw/openclaw) ⭐ 397k — Self-hosted personal AI assistant you control from chat apps; started as 'Clawdbot' built around Claude, now multi-model.
+- [Shannon](https://github.com/KeygraphHQ/shannon) ⭐ 55k — Autonomous AI pentester for web apps and APIs: analyzes source code, then runs real exploits to prove vulnerabilities; Anthropic is a built-in provider.
+- [ArcReel](https://github.com/ArcReel/ArcReel) 🇨🇳 ⭐ 7.7k — Self-hosted, agent-driven video workspace turning novels and scripts into characters, storyboards and short videos, with cross-shot consistency and cost tracking.
 - [Open Claude Cowork](https://github.com/composio-community/open-claude-cowork) ⭐ 4.3k — Open-source Claude Cowork-style desktop chat app powered by the Claude Agent SDK, automating work across 500+ SaaS apps via Composio.
 - [Phantom](https://github.com/ghostwright/phantom) ⭐ 1.5k — Autonomous AI co-worker built on the Claude Agent SDK that runs on its own dedicated machine, with persistent memory, self-improvement and an MCP server.
 - [Boop Agent](https://github.com/raroque/boop-agent) ⭐ 1.4k — Open-source template for a personal agent you text over iMessage, running on the Claude Agent SDK (or Codex) with memory, sub-agents and automations.
@@ -649,31 +649,31 @@ _Agents, apps and libraries built on the Claude API and the Claude Agent SDK, pl
 <sub>Agents that see the screen and drive a desktop or browser.</sub>
 
 - 🏆 **[Anthropic Computer Use Demo](https://github.com/anthropics/claude-quickstarts/tree/main/computer-use-demo)** — Anthropic's reference implementation of Claude computer use: Dockerized Linux desktop, agent loop and Streamlit UI; works with the Claude API, Bedrock or Vertex.
-- [Cua](https://github.com/trycua/cua) ⭐ 35.8k — Open-source computer-use infrastructure: cross-OS sandboxes and VMs, drivers and benchmarks, with an agent SDK supporting Claude computer-use models.
-- [Stagehand](https://github.com/browserbase/stagehand) ⭐ 26.3k — Browserbase's SDK (TypeScript, Python, Go) for AI browser automation with act/extract/observe primitives and an agent mode that works with Claude models.
+- [Cua](https://github.com/trycua/cua) ⭐ 36.6k — Open-source computer-use infrastructure: cross-OS sandboxes and VMs, drivers and benchmarks, with an agent SDK supporting Claude computer-use models.
+- [Stagehand](https://github.com/browserbase/stagehand) ⭐ 26.4k — Browserbase's SDK (TypeScript, Python, Go) for AI browser automation with act/extract/observe primitives and an agent mode that works with Claude models.
 - [Skyvern](https://github.com/Skyvern-AI/skyvern) ⭐ 23.7k — Automates browser-based workflows using LLMs and computer vision; supports Claude models via Anthropic and AWS Bedrock.
 - [Nanobrowser](https://github.com/nanobrowser/nanobrowser) ⭐ 14.6k — Open-source Chrome/Edge extension running AI web automation in your real, logged-in browser, with bring-your-own-key Anthropic, OpenAI and other models.
-- [Agent S](https://github.com/simular-ai/Agent-S) ⭐ 13.2k — Simular's open agentic framework for GUI computer use (Agent S3, strong OSWorld results); Anthropic is a supported main-model provider.
+- [Agent S](https://github.com/simular-ai/Agent-S) ⭐ 13.3k — Simular's open agentic framework for GUI computer use (Agent S3, strong OSWorld results); Anthropic is a supported main-model provider.
 - [Magnitude](https://github.com/magnitudedev/browser-agent) ⭐ 4.2k — Open-source, vision-first browser agent that acts on pixels rather than the DOM; recommends Claude Sonnet for best performance.
 - [agent.exe](https://github.com/corbt/agent.exe) ⭐ 3.5k — Minimal Electron app that lets Claude computer use drive your own desktop directly instead of a sandboxed VM.
 - [Computer Use OOTB](https://github.com/showlab/computer_use_ootb) ⭐ 2k — Out-of-the-box GUI agent for Windows and macOS from NUS Show Lab, running Claude computer use locally without a Docker VM.
-- [mac_computer_use](https://github.com/deedy/mac_computer_use) ⭐ 891 — Fork of Anthropic's computer-use demo that runs natively on macOS, letting Claude control a Mac without a Docker Linux VM.
+- [mac_computer_use](https://github.com/deedy/mac_computer_use) ⭐ 893 — Fork of Anthropic's computer-use demo that runs natively on macOS, letting Claude control a Mac without a Docker Linux VM.
 
 <a id="coding-agents"></a>
 ### Coding Agents with Claude Support
 
 <sub>Other open-source coding agents and IDE extensions commonly run on Claude.</sub>
 
-- 🏆 **[OpenCode](https://github.com/anomalyco/opencode)** ⭐ 233k — Open-source coding agent (terminal TUI, desktop, IDE) from the SST/Anomaly team; provider-agnostic with strong Claude support.
-- 🏆 **[OpenHands](https://github.com/OpenHands/OpenHands)** ⭐ 95.5k — Open platform for autonomous software-development agents (formerly OpenDevin) with CLI, GUI, cloud and SDK; Claude models are among its recommended LLMs.
+- 🏆 **[OpenCode](https://github.com/anomalyco/opencode)** ⭐ 235k — Open-source coding agent (terminal TUI, desktop, IDE) from the SST/Anomaly team; provider-agnostic with strong Claude support.
+- 🏆 **[OpenHands](https://github.com/OpenHands/OpenHands)** ⭐ 96k — Open platform for autonomous software-development agents (formerly OpenDevin) with CLI, GUI, cloud and SDK; Claude models are among its recommended LLMs.
 - 🏆 **[Cline](https://github.com/cline/cline)** ⭐ 72.3k — Autonomous coding agent for VS Code, JetBrains and the terminal, originally 'Claude Dev'; Claude is a first-class model, with plan/act modes and MCP.
-- 🏆 **[Aider](https://github.com/Aider-AI/aider)** ⭐ 50.5k — AI pair-programming CLI that edits your git repo directly; long a top performer with Claude, and home of the Aider LLM leaderboards.
-- [Pi](https://github.com/earendil-works/pi) ⭐ 127k — Minimal, extensible terminal coding agent plus agent toolkit (unified LLM API, agent loop, TUI) with Anthropic among its built-in providers.
-- [Zed](https://github.com/zed-industries/zed) ⭐ 96.8k — High-performance Rust code editor with a built-in agent panel; runs Claude via API or Claude Code through the Agent Client Protocol.
-- [goose](https://github.com/aaif-goose/goose) ⭐ 57.7k — Extensible open-source on-machine AI agent (desktop and CLI) that installs, edits, runs and tests code; supports Anthropic and Claude subscriptions via ACP.
+- 🏆 **[Aider](https://github.com/Aider-AI/aider)** ⭐ 50.6k — AI pair-programming CLI that edits your git repo directly; long a top performer with Claude, and home of the Aider LLM leaderboards.
+- [Pi](https://github.com/earendil-works/pi) ⭐ 128k — Minimal, extensible terminal coding agent plus agent toolkit (unified LLM API, agent loop, TUI) with Anthropic among its built-in providers.
+- [Zed](https://github.com/zed-industries/zed) ⭐ 97.3k — High-performance Rust code editor with a built-in agent panel; runs Claude via API or Claude Code through the Agent Client Protocol.
+- [goose](https://github.com/aaif-goose/goose) ⭐ 58k — Extensible open-source on-machine AI agent (desktop and CLI) that installs, edits, runs and tests code; supports Anthropic and Claude subscriptions via ACP.
 - [Continue](https://github.com/continuedev/continue) ⭐ 36.7k — Open-source coding agent for VS Code, JetBrains and CI checks, with configurable models and rules; Claude is a popular first-class choice.
-- [Crush](https://github.com/charmbracelet/crush) ⭐ 29.7k — Charm's glamorous terminal coding agent with LSP integration, MCP and multi-session support; works with Anthropic Claude among many providers.
-- [Kilo Code](https://github.com/Kilo-Org/kilocode) ⭐ 28.3k — Open-source agentic engineering platform for VS Code, JetBrains and CLI, descended from Cline/Roo Code, with hundreds of models including Claude.
+- [Crush](https://github.com/charmbracelet/crush) ⭐ 29.8k — Charm's glamorous terminal coding agent with LSP integration, MCP and multi-session support; works with Anthropic Claude among many providers.
+- [Kilo Code](https://github.com/Kilo-Org/kilocode) ⭐ 28.4k — Open-source agentic engineering platform for VS Code, JetBrains and CLI, descended from Cline/Roo Code, with hundreds of models including Claude.
 - [Dyad](https://github.com/dyad-sh/dyad) ⭐ 22.6k — Local, open-source AI app builder (v0/Lovable/Bolt alternative) that runs on your machine with your own API keys for Claude and other models.
 - [avante.nvim](https://github.com/avante-corp/avante.nvim) 🇨🇳 ⭐ 18.2k — Neovim plugin emulating the Cursor AI IDE experience with chat, diffs and agentic edits applied in-buffer; Claude is the default provider.
 - [bolt.new](https://github.com/stackblitz/bolt.new) ⭐ 16.6k — Open-source core of StackBlitz's bolt.new: prompt, run, edit and deploy full-stack apps in the browser via WebContainers, originally powered by Claude.
@@ -688,23 +688,23 @@ _Agents, apps and libraries built on the Claude API and the Claude Agent SDK, pl
 
 <sub>Desktop, web and CLI apps for chatting with Claude.</sub>
 
-- 🏆 **[LobeHub](https://github.com/lobehub/lobehub)** 🇨🇳 ⭐ 86.7k — Open-source AI agent workspace (formerly LobeChat) with multi-provider chat, agent teams, MCP plugins and knowledge bases; supports Claude natively.
-- 🏆 **[Cherry Studio](https://github.com/CherryHQ/cherry-studio)** 🇨🇳 ⭐ 54.4k — Cross-platform desktop AI productivity studio with unified access to Claude and other frontier models, autonomous agents, MCP and 300+ assistants.
-- 🏆 **[LibreChat](https://github.com/LibreChat-AI/LibreChat)** ⭐ 48.2k — Self-hostable multi-provider ChatGPT-style interface with agents, MCP, skills and artifacts; native Anthropic endpoint for Claude, plus Bedrock and Vertex.
-- [Open WebUI](https://github.com/open-webui/open-webui) ⭐ 161k — Self-hosted AI interface; connects to Claude via Anthropic's OpenAI-compatible endpoint, or pipe functions for full Messages API features.
+- 🏆 **[LobeHub](https://github.com/lobehub/lobehub)** 🇨🇳 ⭐ 86.8k — Open-source AI agent workspace (formerly LobeChat) with multi-provider chat, agent teams, MCP plugins and knowledge bases; supports Claude natively.
+- 🏆 **[Cherry Studio](https://github.com/CherryHQ/cherry-studio)** 🇨🇳 ⭐ 54.7k — Cross-platform desktop AI productivity studio with unified access to Claude and other frontier models, autonomous agents, MCP and 300+ assistants.
+- 🏆 **[LibreChat](https://github.com/LibreChat-AI/LibreChat)** ⭐ 48.4k — Self-hostable multi-provider ChatGPT-style interface with agents, MCP, skills and artifacts; native Anthropic endpoint for Claude, plus Bedrock and Vertex.
+- [Open WebUI](https://github.com/open-webui/open-webui) ⭐ 162k — Self-hosted AI interface; connects to Claude via Anthropic's OpenAI-compatible endpoint, or pipe functions for full Messages API features.
 - [NextChat](https://github.com/ChatGPTNextWeb/NextChat) 🇨🇳 ⭐ 89k — Lightweight cross-platform AI chat app (web, desktop, mobile) with one-click deployment; supports Claude alongside GPT, Gemini and others.
-- [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) ⭐ 69.2k — All-in-one, local-first AI app for chatting with documents, RAG and agent workflows; Anthropic Claude is a supported LLM provider.
-- [Jan](https://github.com/janhq/jan) ⭐ 46.7k — Open-source, offline-first ChatGPT alternative for running local models, with optional remote providers including Anthropic Claude.
-- [Chatbox](https://github.com/chatboxai/chatbox) 🇨🇳 ⭐ 42.7k — Desktop and mobile AI client supporting Claude, GPT, Gemini and local models, with knowledge bases, MCP tools and image generation.
-- [Khoj](https://github.com/khoj-ai/khoj) ⭐ 38.4k — Self-hostable AI second brain that answers from the web or your documents, with custom agents and research mode; supports Claude models.
+- [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) ⭐ 69.5k — All-in-one, local-first AI app for chatting with documents, RAG and agent workflows; Anthropic Claude is a supported LLM provider.
+- [Jan](https://github.com/janhq/jan) ⭐ 46.8k — Open-source, offline-first ChatGPT alternative for running local models, with optional remote providers including Anthropic Claude.
+- [Chatbox](https://github.com/chatboxai/chatbox) 🇨🇳 ⭐ 42.8k — Desktop and mobile AI client supporting Claude, GPT, Gemini and local models, with knowledge bases, MCP tools and image generation.
+- [Khoj](https://github.com/khoj-ai/khoj) ⭐ 38.5k — Self-hostable AI second brain that answers from the web or your documents, with custom agents and research mode; supports Claude models.
 - [AIChat](https://github.com/sigoden/aichat) ⭐ 10.7k — All-in-one Rust LLM CLI with shell assistant, chat REPL, RAG, tools and agents; supports Claude among 20+ providers.
 - [big-AGI](https://github.com/enricoros/big-AGI) ⭐ 7.2k — Power-user AI suite with multi-model 'Beam' comparisons, personas and voice, featuring first-class Anthropic Claude support.
-- [DeepChat](https://github.com/ThinkInAIXYZ/deepchat) 🇨🇳 ⭐ 6.4k — Open-source desktop AI assistant connecting Claude, GPT, Gemini, DeepSeek and local models, with MCP tool calling and multi-window chats.
+- [DeepChat](https://github.com/ThinkInAIXYZ/deepchat) 🇨🇳 ⭐ 6.5k — Open-source desktop AI assistant connecting Claude, GPT, Gemini, DeepSeek and local models, with MCP tool calling and multi-window chats.
 - [Claude Desktop for Linux (claude-desktop-debian)](https://github.com/aaddrick/claude-desktop-debian) ⭐ 5.6k — Unofficial Linux packaging of Claude Desktop, now repackaging Anthropic's official beta .deb into RPM, AppImage, AUR and Nix builds with Linux fixes.
 - [5ire](https://github.com/nanbingxyz/5ire) 🇨🇳 ⭐ 5.4k — Cross-platform desktop AI assistant and MCP client compatible with major providers including Anthropic, with a local knowledge base and prompt library.
 - [DeepReasoning](https://github.com/winfunc/deepreasoning) ⭐ 5.3k — High-performance Rust inference API and chat UI that feeds DeepSeek R1's chain-of-thought reasoning into Claude for the final answer.
 - [Witsy](https://github.com/Kochava-Studios/witsy) ⭐ 2k — Desktop AI assistant and universal MCP client with bring-your-own-key access to Claude and other models, prompt-anywhere commands and agents.
-- [llm-anthropic](https://github.com/simonw/llm-anthropic) ⭐ 256 — Plugin for Simon Willison's LLM command-line tool adding Claude models, extended thinking and server-side tools such as web search and code execution.
+- [llm-anthropic](https://github.com/simonw/llm-anthropic) ⭐ 255 — Plugin for Simon Willison's LLM command-line tool adding Claude models, extended thinking and server-side tools such as web search and code execution.
 - [Claude for Raycast](https://github.com/raycast/extensions/tree/main/extensions/claude) — Raycast extension for asking Claude from the macOS command bar with your Anthropic API key: model picker, continued conversations, saved answers, selected-text input.
 
 <a id="api-tools"></a>
@@ -712,14 +712,14 @@ _Agents, apps and libraries built on the Claude API and the Claude Agent SDK, pl
 
 <sub>Community SDKs, framework integrations, evals and helpers for the Claude API.</sub>
 
-- 🏆 **[promptfoo](https://github.com/promptfoo/promptfoo)** ⭐ 28.4k — Open-source CLI for testing prompts, agents and RAG, plus AI red-teaming; ships first-class Anthropic and Claude Agent SDK providers.
+- 🏆 **[promptfoo](https://github.com/promptfoo/promptfoo)** ⭐ 28.7k — Open-source CLI for testing prompts, agents and RAG, plus AI red-teaming; ships first-class Anthropic and Claude Agent SDK providers.
 - 🏆 **[Vercel AI SDK - Anthropic Provider](https://ai-sdk.dev/providers/ai-sdk-providers/anthropic)** 📘 — @ai-sdk/anthropic: TypeScript Claude provider for the Vercel AI SDK, covering prompt caching, thinking, batches, MCP connectors and server tools like web search.
-- [LiteLLM](https://github.com/BerriAI/litellm) ⭐ 65.1k — AI gateway and Python SDK calling 100+ LLM APIs in OpenAI format, with Anthropic support, cost tracking, prompt-caching injection and load balancing.
+- [LiteLLM](https://github.com/BerriAI/litellm) ⭐ 65.4k — AI gateway and Python SDK calling 100+ LLM APIs in OpenAI format, with Anthropic support, cost tracking, prompt-caching injection and load balancing.
 - [aisuite](https://github.com/andrewyng/aisuite) ⭐ 16.5k — Andrew Ng's simple, unified Python interface to many generative AI providers, letting you swap Claude and other models by changing one string.
 - [Instructor](https://github.com/567-labs/instructor) ⭐ 14.2k — Structured outputs for LLMs via Pydantic models with validation and retries; supports Anthropic Claude through tool-based extraction.
 - [Rig](https://github.com/0xPlaygrounds/rig) ⭐ 9.5k — Modular Rust library for building LLM applications and agents, with an Anthropic Claude provider alongside OpenAI, Gemini and others.
 - [RubyLLM](https://github.com/crmne/ruby_llm) ⭐ 4.5k — Elegant Ruby AI framework offering one API for chat, tools, vision, embeddings and Rails integration across Claude and other providers.
-- [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) ⭐ 3.5k — UK AI Security Institute's framework for LLM evaluations, covering benchmarks, agentic tasks and sandboxes, with a native Anthropic provider.
+- [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) ⭐ 3.6k — UK AI Security Institute's framework for LLM evaluations, covering benchmarks, agentic tasks and sandboxes, with a native Anthropic provider.
 - [Prism](https://github.com/prism-php/prism) ⭐ 2.4k — Unified Laravel/PHP interface for working with LLMs, including a full-featured Anthropic provider for Claude with tools and structured output.
 - [tokencost](https://github.com/AgentOps-AI/tokencost) ⭐ 2k — Token counting and price estimation for 400+ LLMs, using Anthropic's token-counting API for newer Claude models.
 - [Elixir LangChain](https://github.com/brainlid/langchain) ⭐ 1.2k — LangChain-style framework for integrating LLMs into Elixir apps, with ChatAnthropic support for Claude, extended thinking and AWS Bedrock.
@@ -744,15 +744,15 @@ _Guides, must-read articles, courses, prompts, videos and newsletters._
 
 <sub>Community handbooks, best practices and tip collections.</sub>
 
-- 🏆 **[Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code)** 🇨🇳 ⭐ 81.7k — Hands-on course building a nano Claude Code-like agent harness from scratch in Python, one mechanism per lesson; English, Chinese, Japanese.
-- 🏆 **[Claude Code Best Practice (shanraisshan)](https://github.com/shanraisshan/claude-code-best-practice)** ⭐ 69.9k — Collection of Claude Code best practices, from prompting and CLAUDE.md to skills, subagents, hooks and debugging.
-- [Claude HowTo](https://github.com/luongnv89/claude-howto) ⭐ 48k — Visual, example-driven Claude Code guide with a level-based learning path and copy-paste templates for commands, skills, hooks and MCP.
+- 🏆 **[Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code)** 🇨🇳 ⭐ 81.9k — Hands-on course building a nano Claude Code-like agent harness from scratch in Python, one mechanism per lesson; English, Chinese, Japanese.
+- 🏆 **[Claude Code Best Practice (shanraisshan)](https://github.com/shanraisshan/claude-code-best-practice)** ⭐ 74.6k — Collection of Claude Code best practices, from prompting and CLAUDE.md to skills, subagents, hooks and debugging.
+- [Claude HowTo](https://github.com/luongnv89/claude-howto) ⭐ 48.1k — Visual, example-driven Claude Code guide with a level-based learning path and copy-paste templates for commands, skills, hooks and MCP.
 - [Context Engineering Intro](https://github.com/coleam00/context-engineering-intro) ⭐ 13.9k — Template and walkthrough for context engineering with Claude Code: INITIAL.md specs, PRP generation, examples and CLAUDE.md rules.
-- [Claude Code Tips (ykdojo)](https://github.com/ykdojo/claude-code-tips) ⭐ 10.4k — 45+ practical Claude Code tips from basics to advanced, including a custom status line script and running Claude Code in containers.
+- [Claude Code Tips (ykdojo)](https://github.com/ykdojo/claude-code-tips) ⭐ 10.5k — 45+ practical Claude Code tips from basics to advanced, including a custom status line script and running Claude Code in containers.
 - [Claude Code Ultimate Guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) ⭐ 7.7k — Very comprehensive Claude Code guide covering agentic workflows, hooks, skills, MCP, quizzes and production-ready templates.
-- [Claude Code Guide (zebbern)](https://github.com/zebbern/claude-code-guide) ⭐ 4.7k — Community guide to Claude Code setup, commands, workflows, agents, skills and tips, from beginner to power user.
-- [claude-code-mastering](https://github.com/revfactory/claude-code-mastering) 🇰🇷 ⭐ 775 — Korean-language book-style guide to mastering Claude Code, published openly on GitHub Pages.
-- [cc101](https://github.com/fivetaku/cc101) 🇰🇷 ⭐ 309 — Korean beginner guide to Claude Code (with English content), built as a Next.js site; also localized to Japanese.
+- [Claude Code Guide (zebbern)](https://github.com/zebbern/claude-code-guide) ⭐ 4.8k — Community guide to Claude Code setup, commands, workflows, agents, skills and tips, from beginner to power user.
+- [claude-code-mastering](https://github.com/revfactory/claude-code-mastering) 🇰🇷 ⭐ 774 — Korean-language book-style guide to mastering Claude Code, published openly on GitHub Pages.
+- [cc101](https://github.com/fivetaku/cc101) 🇰🇷 ⭐ 312 — Korean beginner guide to Claude Code (with English content), built as a Next.js site; also localized to Japanese.
 - [ClaudeLog](https://claudelog.com) 🌐 — Independent community knowledge base of Claude Code docs, tutorials, mechanics and best practices drawn from real-world usage.
 
 <a id="articles"></a>
@@ -800,7 +800,7 @@ _Guides, must-read articles, courses, prompts, videos and newsletters._
 
 <sub>Prompt libraries and techniques that work well with Claude.</sub>
 
-- 🏆 **[Prompt Engineering Interactive Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial)** ⭐ 40.7k — Anthropic's interactive, exercise-filled notebook tutorial teaching prompt engineering fundamentals for Claude.
+- 🏆 **[Prompt Engineering Interactive Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial)** ⭐ 40.9k — Anthropic's interactive, exercise-filled notebook tutorial teaching prompt engineering fundamentals for Claude.
 - [Awesome Claude Prompts](https://github.com/langgptai/awesome-claude-prompts) 🇨🇳 ⭐ 5.6k — Curated collection of Claude prompts and prompting techniques for getting better results from Claude.
 - [Claude Prompting Best Practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) 📘 — Anthropic's living prompt-engineering reference for current Claude models: clarity, examples, XML, thinking, tool use, agentic systems, migration.
 - [Claude System Prompts (Release Notes)](https://platform.claude.com/docs/en/release-notes/system-prompts/overview) 📘 — Anthropic's officially published claude.ai and app system prompts for each Claude model, with dated updates.
@@ -892,11 +892,11 @@ _Bilibili creators, Chinese guides, communities and the domestic model providers
 
 - 🏆 **[AI-Coding-Guide-Zh (Claude Code 中文教程)](https://github.com/KimYx0207/AI-Coding-Guide-Zh)** 🇨🇳 ⭐ 6.6k — Large Chinese tutorial series: 50 guides plus cheat sheet covering Claude Code, Codex, OpenClaw and WorkBuddy learning paths.
 - 🏆 **[Claude Code 官方中文文档](https://code.claude.com/docs/zh-CN/overview)** 📘 🇨🇳 — Anthropic's official Simplified Chinese Claude Code documentation: install, CLAUDE.md, skills, hooks, MCP, subagents, Agent SDK.
-- [鱼皮 AI 知识库 (ai-guide)](https://github.com/liyupi/ai-guide) 🇨🇳 ⭐ 22.9k — Programmer Yupi's free AI knowledge base and vibe-coding tutorial, with Claude Code topics, tips and 'build your own Claude Code'.
+- [鱼皮 AI 知识库 (ai-guide)](https://github.com/liyupi/ai-guide) 🇨🇳 ⭐ 23.1k — Programmer Yupi's free AI knowledge base and vibe-coding tutorial, with Claude Code topics, tips and 'build your own Claude Code'.
 - [claude-howto-zh-cn](https://github.com/lhfer/claude-howto-zh-cn) 🇨🇳 ⭐ 2.3k — Localized Chinese rewrite of luongnv89/claude-howto for beginners, keeping command/config compatibility with learning paths.
 - [everything-claude-code-zh](https://github.com/xu-xiang/everything-claude-code-zh) 🇨🇳 ⭐ 2.1k — Chinese translation of everything-claude-code: hackathon-winning agents, skills, hooks, commands, rules and MCP configs.
-- [claude-code-guide（国内如何使用 Claude Code）](https://github.com/claude-code-chinese/claude-code-guide) 🇨🇳 ⭐ 704 — Beginner-friendly Chinese intro and teaching guide to Claude Code, including notes for users in mainland China.
-- [awesome-claudcode-tutorial](https://github.com/xianyu110/awesome-claudcode-tutorial) 🇨🇳 ⭐ 652 — Comprehensive Chinese Claude Code tutorial from zero to enterprise use: 200+ articles plus a 29-chapter course.
+- [claude-code-guide（国内如何使用 Claude Code）](https://github.com/claude-code-chinese/claude-code-guide) 🇨🇳 ⭐ 707 — Beginner-friendly Chinese intro and teaching guide to Claude Code, including notes for users in mainland China.
+- [awesome-claudcode-tutorial](https://github.com/xianyu110/awesome-claudcode-tutorial) 🇨🇳 ⭐ 655 — Comprehensive Chinese Claude Code tutorial from zero to enterprise use: 200+ articles plus a 29-chapter course.
 - [Claude Code 橙皮书 (claude-code-orange-book)](https://github.com/alchaincyf/claude-code-orange-book) 🇨🇳 ⭐ 340 — 'Orange Book' complete practical guide to Claude Code by indie developer HuaShu, with Chinese edition.
 - [菜鸟教程 Claude Code 教程](https://www.runoob.com/claude-code/claude-code-tutorial.html) 🎓 🇨🇳 — Runoob's multi-chapter Chinese Claude Code tutorial: install, DeepSeek/Coding Plan setup, CLAUDE.md, MCP, subagents, skills, hooks, SDK.
 - [Claude Code 完全指南：使用方式、技巧与最佳实践（掘金）](https://juejin.cn/post/7592079304923824138) 📝 🇨🇳 · _by knqiufan_ — Long Juejin reference covering Claude Code install, Skills, Hooks, MCP, Subagents, CLAUDE.md, advanced modes and troubleshooting.
@@ -936,7 +936,7 @@ _Bilibili creators, Chinese guides, communities and the domestic model providers
 
 <sub>Projects by Chinese developers that appear in the functional categories above.</sub>
 
-[CC Switch](https://github.com/farion1231/cc-switch) ⭐161k · [LobeHub](https://github.com/lobehub/lobehub) ⭐86.7k · [Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code) ⭐81.7k · [Cherry Studio](https://github.com/CherryHQ/cherry-studio) ⭐54.4k · [Claude Code Router](https://github.com/musistudio/claude-code-router) ⭐38.6k · [AionUi](https://github.com/iOfficeAI/AionUi) ⭐34.9k · [baoyu-skills](https://github.com/JimLiu/baoyu-skills) ⭐28.4k · [NextChat](https://github.com/ChatGPTNextWeb/NextChat) ⭐89k · [Chatbox](https://github.com/chatboxai/chatbox) ⭐42.7k · [avante.nvim](https://github.com/avante-corp/avante.nvim) ⭐18.2k · [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) ⭐17.7k · [cc-connect](https://github.com/chenhg5/cc-connect) ⭐16.7k · [Trellis](https://github.com/mindfold-ai/Trellis) ⭐15.2k · [Claude Context](https://github.com/zilliztech/claude-context) ⭐12.8k · [Chrome MCP Server (mcp-chrome)](https://github.com/hangwin/mcp-chrome) ⭐12.6k · [jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) ⭐8k · [Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH) ⭐7.9k · [ArcReel](https://github.com/ArcReel/ArcReel) ⭐7.6k · [CodePilot](https://github.com/op7418/CodePilot) ⭐6.5k · [DeepChat](https://github.com/ThinkInAIXYZ/deepchat) ⭐6.4k · [ZCF (Zero-Config Code Flow)](https://github.com/UfoMiao/zcf) ⭐6.1k · [CCG Workflow](https://github.com/fengshao1227/ccg-workflow) ⭐6k · [Awesome Claude Prompts](https://github.com/langgptai/awesome-claude-prompts) ⭐5.6k · [5ire](https://github.com/nanbingxyz/5ire) ⭐5.4k · [awesome-agent-skills (Agent Skills 终极指南)](https://github.com/libukai/awesome-agent-skills) ⭐5.2k · [Kode](https://github.com/shareAI-lab/Kode-CLI) ⭐5.2k · [mcp-feedback-enhanced](https://github.com/Minidoracat/mcp-feedback-enhanced) ⭐3.7k · [CCometixLine](https://github.com/Haleclipse/CCometixLine) ⭐3.6k · [claude-code-proxy (fuergaosi233)](https://github.com/fuergaosi233/claude-code-proxy) ⭐2.8k · [CodexMCP](https://github.com/GuDaStudio/codexmcp) ⭐2k · [claude-code-settings (feiskyer)](https://github.com/feiskyer/claude-code-settings) ⭐1.7k · [NekroAgent](https://github.com/KroMiose/nekro-agent) ⭐1.2k · [Claude_skills_zh-CN](https://github.com/LeastBit/Claude_skills_zh-CN) ⭐636 · [awesome-claude-code (LangGPT 中文版)](https://github.com/LangGPT/awesome-claude-code) ⭐278 · [Z.ai GLM Coding Plan for Claude Code](https://docs.z.ai/devpack/tool/claude) · [mcp.so](https://mcp.so) · [魔搭 ModelScope MCP 广场](https://modelscope.cn/mcp)
+[CC Switch](https://github.com/farion1231/cc-switch) ⭐163k · [LobeHub](https://github.com/lobehub/lobehub) ⭐86.8k · [Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code) ⭐81.9k · [Cherry Studio](https://github.com/CherryHQ/cherry-studio) ⭐54.7k · [Claude Code Router](https://github.com/musistudio/claude-code-router) ⭐38.7k · [AionUi](https://github.com/iOfficeAI/AionUi) ⭐35k · [baoyu-skills](https://github.com/JimLiu/baoyu-skills) ⭐28.6k · [NextChat](https://github.com/ChatGPTNextWeb/NextChat) ⭐89k · [Chatbox](https://github.com/chatboxai/chatbox) ⭐42.8k · [avante.nvim](https://github.com/avante-corp/avante.nvim) ⭐18.2k · [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) ⭐17.8k · [cc-connect](https://github.com/chenhg5/cc-connect) ⭐16.7k · [Trellis](https://github.com/mindfold-ai/Trellis) ⭐15.2k · [Claude Context](https://github.com/zilliztech/claude-context) ⭐12.8k · [Chrome MCP Server (mcp-chrome)](https://github.com/hangwin/mcp-chrome) ⭐12.6k · [jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) ⭐8.1k · [Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH) ⭐7.9k · [ArcReel](https://github.com/ArcReel/ArcReel) ⭐7.7k · [CodePilot](https://github.com/op7418/CodePilot) ⭐6.6k · [DeepChat](https://github.com/ThinkInAIXYZ/deepchat) ⭐6.5k · [ZCF (Zero-Config Code Flow)](https://github.com/UfoMiao/zcf) ⭐6.1k · [CCG Workflow](https://github.com/fengshao1227/ccg-workflow) ⭐6k · [Awesome Claude Prompts](https://github.com/langgptai/awesome-claude-prompts) ⭐5.6k · [5ire](https://github.com/nanbingxyz/5ire) ⭐5.4k · [awesome-agent-skills (Agent Skills 终极指南)](https://github.com/libukai/awesome-agent-skills) ⭐5.3k · [Kode](https://github.com/shareAI-lab/Kode-CLI) ⭐5.2k · [mcp-feedback-enhanced](https://github.com/Minidoracat/mcp-feedback-enhanced) ⭐3.7k · [CCometixLine](https://github.com/Haleclipse/CCometixLine) ⭐3.6k · [claude-code-proxy (fuergaosi233)](https://github.com/fuergaosi233/claude-code-proxy) ⭐2.8k · [CodexMCP](https://github.com/GuDaStudio/codexmcp) ⭐2k · [claude-code-settings (feiskyer)](https://github.com/feiskyer/claude-code-settings) ⭐1.7k · [NekroAgent](https://github.com/KroMiose/nekro-agent) ⭐1.2k · [Claude_skills_zh-CN](https://github.com/LeastBit/Claude_skills_zh-CN) ⭐639 · [awesome-claude-code (LangGPT 中文版)](https://github.com/LangGPT/awesome-claude-code) ⭐278 · [Z.ai GLM Coding Plan for Claude Code](https://docs.z.ai/devpack/tool/claude) · [mcp.so](https://mcp.so) · [魔搭 ModelScope MCP 广场](https://modelscope.cn/mcp)
 
 <div align="right"><a href="#top">↑ back to top</a></div>
 
@@ -985,9 +985,9 @@ _Where people hang out, plus resources in Japanese, Korean and other languages, 
 
 <sub>Other curated lists worth bookmarking.</sub>
 
-- 🏆 **[Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code)** ⭐ 60k — The leading hand-picked list of Claude Code skills, hooks, slash commands, orchestrators, applications and plugins.
-- [Awesome Claude Skills (ComposioHQ)](https://github.com/ComposioHQ/awesome-claude-skills) ⭐ 81.6k — Curated list of Claude Skills, resources and tools for customizing Claude workflows.
-- [awesome-agent-skills (Agent Skills 终极指南)](https://github.com/libukai/awesome-agent-skills) 🇨🇳 ⭐ 5.2k — Chinese-first ultimate guide to Agent Skills: quick start, resources, curated skills and toolkits for Claude and other agents.
+- 🏆 **[Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code)** ⭐ 60.5k — The leading hand-picked list of Claude Code skills, hooks, slash commands, orchestrators, applications and plugins.
+- [Awesome Claude Skills (ComposioHQ)](https://github.com/ComposioHQ/awesome-claude-skills) ⭐ 82k — Curated list of Claude Skills, resources and tools for customizing Claude workflows.
+- [awesome-agent-skills (Agent Skills 终极指南)](https://github.com/libukai/awesome-agent-skills) 🇨🇳 ⭐ 5.3k — Chinese-first ultimate guide to Agent Skills: quick start, resources, curated skills and toolkits for Claude and other agents.
 - [awesome-claude-code (LangGPT 中文版)](https://github.com/LangGPT/awesome-claude-code) 🇨🇳 ⭐ 278 — Claude Code curated resource list by LangGPT (Yunzhong Jiangshu) with a Simplified Chinese edition: projects, prompts, agents, commands.
 
 <div align="right"><a href="#top">↑ back to top</a></div>
