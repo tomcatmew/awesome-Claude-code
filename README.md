@@ -9,9 +9,9 @@
 # Awesome Claude Code
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Resources](https://img.shields.io/badge/resources-555-d97757?style=flat-square)](#contents)
+[![Resources](https://img.shields.io/badge/resources-556-d97757?style=flat-square)](#contents)
 [![Website](https://img.shields.io/badge/website-online-2ea44f?style=flat-square)](https://tomcatmew.github.io/awesome-Claude-code/)
-[![Updated](https://img.shields.io/badge/updated-2026--12--21-blue?style=flat-square)](https://github.com/tomcatmew/awesome-Claude-code/commits/main)
+[![Updated](https://img.shields.io/badge/updated-2026--12--26-blue?style=flat-square)](https://github.com/tomcatmew/awesome-Claude-code/commits/main)
 [![Stars](https://img.shields.io/github/stars/tomcatmew/awesome-Claude-code?style=flat-square&color=yellow)](https://github.com/tomcatmew/awesome-Claude-code/stargazers)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 
@@ -26,7 +26,7 @@ If this list saves you time, a ⭐ helps other Claude Code users find it. Spotte
 
 </div>
 
-> **555** resources · **41** categories · **364** GitHub repos with **9.8M** total stars · updated **2026-12-21**
+> **556** resources · **41** categories · **365** GitHub repos with **9.8M** total stars · updated **2026-12-26**
 >
 > **Legend:** 🏆 top pick · ⭐ GitHub stars (refreshed weekly) · 🇨🇳 Chinese · 🇯🇵 Japanese · 🇰🇷 Korean · 🗄️ archived · 📘 docs · 📝 article · 🎓 course · 📺 video · 💬 community
 
@@ -58,8 +58,8 @@ New to Claude Code? These are the resources most people end up using.
   - [Agent Skills](#skills) <sub>23</sub> · [Subagents](#subagents) <sub>8</sub> · [Slash Commands](#commands) <sub>7</sub> · [Hooks](#hooks) <sub>13</sub> · [Plugins & Marketplaces](#plugins) <sub>11</sub> · [CLAUDE.md, Configs & Templates](#claude-md) <sub>12</sub>
 - 🧭 [Workflows & Orchestration](#workflows) <sub>64</sub>
   - [Frameworks & Methodologies](#frameworks) <sub>19</sub> · [Multi-Agent & Parallel Sessions](#orchestration) <sub>26</sub> · [Memory & Context](#memory-context) <sub>19</sub>
-- 🛠️ [Tooling](#tooling) <sub>79</sub>
-  - [Usage & Cost Monitoring](#usage-monitoring) <sub>10</sub> · [Statuslines](#statusline) <sub>8</sub> · [GUI, Web & Mobile Clients](#gui-clients) <sub>10</sub> · [IDE & Editor Integrations](#ide) <sub>12</sub> · [Model Routers & Provider Switchers](#routers-proxies) <sub>12</sub> · [Sandboxing & Containers](#sandbox) <sub>9</sub> · [CI/CD & GitHub Automation](#ci-cd) <sub>6</sub> · [Logs, Transcripts & Observability](#observability) <sub>12</sub>
+- 🛠️ [Tooling](#tooling) <sub>80</sub>
+  - [Usage & Cost Monitoring](#usage-monitoring) <sub>10</sub> · [Statuslines](#statusline) <sub>8</sub> · [GUI, Web & Mobile Clients](#gui-clients) <sub>11</sub> · [IDE & Editor Integrations](#ide) <sub>12</sub> · [Model Routers & Provider Switchers](#routers-proxies) <sub>12</sub> · [Sandboxing & Containers](#sandbox) <sub>9</sub> · [CI/CD & GitHub Automation](#ci-cd) <sub>6</sub> · [Logs, Transcripts & Observability](#observability) <sub>12</sub>
 - 🔌 [Model Context Protocol (MCP)](#mcp) <sub>81</sub>
   - [MCP Servers](#mcp-servers) <sub>55</sub> · [MCP SDKs & Dev Tools](#mcp-dev) <sub>15</sub> · [MCP Directories & Registries](#mcp-directories) <sub>11</sub>
 - 🤖 [Building with Claude](#building) <sub>73</sub>
@@ -396,6 +396,7 @@ _Everything around the CLI: usage tracking, statuslines, GUIs, editor integratio
 - [VibeTunnel](https://github.com/amantus-ai/vibetunnel) ⭐ 4.7k — Turns any browser into your terminal so you can monitor and command Claude Code and other agents from anywhere, including your phone.
 - [Vibe Notch (formerly Claude Island)](https://github.com/farouqaldori/vibe-notch) ⭐ 2.5k — macOS notch app showing Dynamic Island-style Claude Code session status and letting you approve or deny tool permissions from an overlay.
 - [claude-code-viewer](https://github.com/d-kimuson/claude-code-viewer) 🇯🇵 ⭐ 1.3k 🗄️ archived — Full-featured web client for browsing and interacting with Claude Code projects and sessions.
+- [claude-kk](https://github.com/kk43994/claude-kk) 🇨🇳 — One-click desktop setup client for Claude Code: install, sign in, start building.
 
 <a id="ide"></a>
 ### IDE & Editor Integrations
@@ -936,7 +937,7 @@ _Bilibili creators, Chinese guides, communities and the domestic model providers
 
 <sub>Projects by Chinese developers that appear in the functional categories above.</sub>
 
-[CC Switch](https://github.com/farion1231/cc-switch) ⭐163k · [LobeHub](https://github.com/lobehub/lobehub) ⭐86.8k · [Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code) ⭐81.9k · [Cherry Studio](https://github.com/CherryHQ/cherry-studio) ⭐54.7k · [Claude Code Router](https://github.com/musistudio/claude-code-router) ⭐38.7k · [AionUi](https://github.com/iOfficeAI/AionUi) ⭐35k · [baoyu-skills](https://github.com/JimLiu/baoyu-skills) ⭐28.6k · [NextChat](https://github.com/ChatGPTNextWeb/NextChat) ⭐89k · [Chatbox](https://github.com/chatboxai/chatbox) ⭐42.8k · [avante.nvim](https://github.com/avante-corp/avante.nvim) ⭐18.2k · [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) ⭐17.8k · [cc-connect](https://github.com/chenhg5/cc-connect) ⭐16.7k · [Trellis](https://github.com/mindfold-ai/Trellis) ⭐15.2k · [Claude Context](https://github.com/zilliztech/claude-context) ⭐12.8k · [Chrome MCP Server (mcp-chrome)](https://github.com/hangwin/mcp-chrome) ⭐12.6k · [jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) ⭐8.1k · [Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH) ⭐7.9k · [ArcReel](https://github.com/ArcReel/ArcReel) ⭐7.7k · [CodePilot](https://github.com/op7418/CodePilot) ⭐6.6k · [DeepChat](https://github.com/ThinkInAIXYZ/deepchat) ⭐6.5k · [ZCF (Zero-Config Code Flow)](https://github.com/UfoMiao/zcf) ⭐6.1k · [CCG Workflow](https://github.com/fengshao1227/ccg-workflow) ⭐6k · [Awesome Claude Prompts](https://github.com/langgptai/awesome-claude-prompts) ⭐5.6k · [5ire](https://github.com/nanbingxyz/5ire) ⭐5.4k · [awesome-agent-skills (Agent Skills 终极指南)](https://github.com/libukai/awesome-agent-skills) ⭐5.3k · [Kode](https://github.com/shareAI-lab/Kode-CLI) ⭐5.2k · [mcp-feedback-enhanced](https://github.com/Minidoracat/mcp-feedback-enhanced) ⭐3.7k · [CCometixLine](https://github.com/Haleclipse/CCometixLine) ⭐3.6k · [claude-code-proxy (fuergaosi233)](https://github.com/fuergaosi233/claude-code-proxy) ⭐2.8k · [CodexMCP](https://github.com/GuDaStudio/codexmcp) ⭐2k · [claude-code-settings (feiskyer)](https://github.com/feiskyer/claude-code-settings) ⭐1.7k · [NekroAgent](https://github.com/KroMiose/nekro-agent) ⭐1.2k · [Claude_skills_zh-CN](https://github.com/LeastBit/Claude_skills_zh-CN) ⭐639 · [awesome-claude-code (LangGPT 中文版)](https://github.com/LangGPT/awesome-claude-code) ⭐278 · [Z.ai GLM Coding Plan for Claude Code](https://docs.z.ai/devpack/tool/claude) · [mcp.so](https://mcp.so) · [魔搭 ModelScope MCP 广场](https://modelscope.cn/mcp)
+[CC Switch](https://github.com/farion1231/cc-switch) ⭐163k · [LobeHub](https://github.com/lobehub/lobehub) ⭐86.8k · [Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code) ⭐81.9k · [Cherry Studio](https://github.com/CherryHQ/cherry-studio) ⭐54.7k · [Claude Code Router](https://github.com/musistudio/claude-code-router) ⭐38.7k · [AionUi](https://github.com/iOfficeAI/AionUi) ⭐35k · [baoyu-skills](https://github.com/JimLiu/baoyu-skills) ⭐28.6k · [NextChat](https://github.com/ChatGPTNextWeb/NextChat) ⭐89k · [Chatbox](https://github.com/chatboxai/chatbox) ⭐42.8k · [avante.nvim](https://github.com/avante-corp/avante.nvim) ⭐18.2k · [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) ⭐17.8k · [cc-connect](https://github.com/chenhg5/cc-connect) ⭐16.7k · [Trellis](https://github.com/mindfold-ai/Trellis) ⭐15.2k · [Claude Context](https://github.com/zilliztech/claude-context) ⭐12.8k · [Chrome MCP Server (mcp-chrome)](https://github.com/hangwin/mcp-chrome) ⭐12.6k · [jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) ⭐8.1k · [Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH) ⭐7.9k · [ArcReel](https://github.com/ArcReel/ArcReel) ⭐7.7k · [CodePilot](https://github.com/op7418/CodePilot) ⭐6.6k · [DeepChat](https://github.com/ThinkInAIXYZ/deepchat) ⭐6.5k · [ZCF (Zero-Config Code Flow)](https://github.com/UfoMiao/zcf) ⭐6.1k · [CCG Workflow](https://github.com/fengshao1227/ccg-workflow) ⭐6k · [Awesome Claude Prompts](https://github.com/langgptai/awesome-claude-prompts) ⭐5.6k · [5ire](https://github.com/nanbingxyz/5ire) ⭐5.4k · [awesome-agent-skills (Agent Skills 终极指南)](https://github.com/libukai/awesome-agent-skills) ⭐5.3k · [Kode](https://github.com/shareAI-lab/Kode-CLI) ⭐5.2k · [mcp-feedback-enhanced](https://github.com/Minidoracat/mcp-feedback-enhanced) ⭐3.7k · [CCometixLine](https://github.com/Haleclipse/CCometixLine) ⭐3.6k · [claude-code-proxy (fuergaosi233)](https://github.com/fuergaosi233/claude-code-proxy) ⭐2.8k · [CodexMCP](https://github.com/GuDaStudio/codexmcp) ⭐2k · [claude-code-settings (feiskyer)](https://github.com/feiskyer/claude-code-settings) ⭐1.7k · [NekroAgent](https://github.com/KroMiose/nekro-agent) ⭐1.2k · [Claude_skills_zh-CN](https://github.com/LeastBit/Claude_skills_zh-CN) ⭐639 · [awesome-claude-code (LangGPT 中文版)](https://github.com/LangGPT/awesome-claude-code) ⭐278 · [Z.ai GLM Coding Plan for Claude Code](https://docs.z.ai/devpack/tool/claude) · [mcp.so](https://mcp.so) · [魔搭 ModelScope MCP 广场](https://modelscope.cn/mcp) · [claude-kk](https://github.com/kk43994/claude-kk)
 
 <div align="right"><a href="#top">↑ back to top</a></div>
 
