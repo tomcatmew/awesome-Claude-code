@@ -621,6 +621,22 @@
     "featured": true
   },
   {
+    "name": "SkillRank",
+    "url": "https://getskillrank.com/",
+    "category": "skills",
+    "type": "website",
+    "desc": {
+      "en": "Compare Claude Code skills by task, check requirements against source files and track GitHub star growth for each repository.",
+      "zh": "按任务对比 Claude Code 技能，依据源文件核对使用要求，并查看各仓库的 GitHub 星标走势。"
+    },
+    "tags": [
+      "skills",
+      "directory",
+      "claude-code"
+    ],
+    "featured": false
+  },
+  {
     "name": "vercel-labs/skills (npx skills)",
     "url": "https://github.com/vercel-labs/skills",
     "category": "skills",
