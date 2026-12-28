@@ -4866,6 +4866,25 @@
     "group": "data"
   },
   {
+    "name": "CorpusIQ",
+    "url": "https://github.com/CorpusIQ/mcp-manifest",
+    "category": "mcp-servers",
+    "type": "repo",
+    "desc": {
+      "en": "Hosted MCP server connecting Claude to 40+ business systems (Stripe, Shopify, QuickBooks, GA4) with read-only, source-cited answers.",
+      "zh": "托管 MCP 服务器，将 Claude 连接到 40 多个业务系统（Stripe、Shopify、QuickBooks、GA4），返回只读、可溯源的答案。"
+    },
+    "tags": [
+      "business",
+      "data",
+      "analytics",
+      "remote",
+      "official"
+    ],
+    "group": "data",
+    "featured": false
+  },
+  {
     "name": "arXiv MCP Server",
     "url": "https://github.com/blazickjp/arxiv-mcp-server",
     "category": "mcp-servers",
