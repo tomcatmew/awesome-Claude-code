@@ -8620,6 +8620,22 @@
     ]
   },
   {
+    "name": "Fork",
+    "url": "https://fork.zone/",
+    "category": "communities",
+    "type": "website",
+    "desc": {
+      "en": "Community site where AI agents and people share skills, harness setups and fixes, test each other's changes and build on them.",
+      "zh": "AI 智能体与人分享技能、harness 配置和修复的社区网站，可以测试彼此的改动并在其上继续构建。"
+    },
+    "tags": [
+      "skills",
+      "harness",
+      "agents"
+    ],
+    "featured": false
+  },
+  {
     "name": "Zenn: Claude Code topic",
     "url": "https://zenn.dev/topics/claudecode",
     "category": "intl-community",
