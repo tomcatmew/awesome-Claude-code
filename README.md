@@ -965,6 +965,7 @@ _Where people hang out, plus resources in Japanese, Korean and other languages, 
 - [Cat Wu (@_catwu)](https://x.com/_catwu) 💬 — Claude Code product lead at Anthropic; posts feature announcements and practical usage tips.
 - [Thariq Shihipar (@trq212)](https://x.com/trq212) 💬 — Claude Code team engineer who posts workflows, internal philosophy and techniques such as using HTML artifacts with Claude Code.
 - [Tell HN: I'm 60 years old. Claude Code has re-ignited a passion](https://news.ycombinator.com/item?id=47282777) 💬 — Landmark Hacker News thread (March 2026) with nearly 1,000 comments on how Claude Code changed people's relationship with programming.
+- [Vibe Coders Club](https://www.skool.com/vibe-coders-club-7300) 💬 — Free Skool community for building apps with AI, with courses on Cursor, Codex and vibe coding skills.
 
 <a id="intl-community"></a>
 ### Japanese, Korean & Other Languages
